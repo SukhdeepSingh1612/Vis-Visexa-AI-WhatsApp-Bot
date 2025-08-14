@@ -1,0 +1,42 @@
+services:
+  chatbot:
+    build:
+      context: .
+    env_file:
+      - .env
+    restart: always
+    ports:
+      - "3002:3002"
+    volumes:
+      - ./logs:/app/logs
+      - ./chroma_data:/app/chroma_data
+      - ./knowledge_base:/app/knowledge_base
+    depends_on:
+      - redis
+      - chromadb
+    environment:
+      - CHROMADB_HOST=chromadb
+      - REDIS_HOST=redis
+
+  redis:
+    image: redis:latest
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --appendonly yes
+
+  chromadb:
+    image: chromadb/chroma:latest
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./chroma_data:/chroma/chroma
+    environment:
+      - CHROMA_SERVER_HOST=0.0.0.0
+      - CHROMA_SERVER_HTTP_PORT=8000
+      - ALLOW_RESET=TRUE
+
+volumes:
+  redis_data:
+    driver: local
