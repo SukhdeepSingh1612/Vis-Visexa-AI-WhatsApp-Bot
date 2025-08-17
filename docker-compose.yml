@@ -1,33 +1,76 @@
 services:
+  # Enhanced Multimodal WhatsApp Bot
   chatbot:
     build:
       context: .
-    env_file:
-      - .env
-    restart: always
+      dockerfile: Dockerfile
+    container_name: visai_multimodal_bot
+    restart: unless-stopped
     ports:
       - "3002:3002"
     volumes:
+      # Persist generated images and media
+      - ./generated_images:/app/generated_images
+      - ./media:/app/media
       - ./logs:/app/logs
       - ./chroma_data:/app/chroma_data
       - ./knowledge_base:/app/knowledge_base
+      # Mount .env file (create from .env.example)
+      - ./.env:/app/.env:ro
+    environment:
+      # Core settings
+      - ENVIRONMENT=production
+      - DEBUG=False
+      - LOG_LEVEL=INFO
+      - PYTHONPATH=/app
+      
+      # Service connections
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - CHROMADB_HOST=chromadb
+      - CHROMADB_PORT=8000
+      
+      # Image generation settings
+      - DEFAULT_IMAGE_SIZE=1024x1024
+      - DEFAULT_IMAGE_STYLE=realistic
+      - MAX_IMAGES_PER_USER_PER_DAY=50
+      - AUTO_CLEANUP_ENABLED=true
+      - CLEANUP_OLDER_THAN_DAYS=7
     depends_on:
       - redis
       - chromadb
-    environment:
-      - CHROMADB_HOST=chromadb
-      - REDIS_HOST=redis
+    networks:
+      - visai_network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3002/admin/health-check"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
 
+  # Redis for session management and caching
   redis:
-    image: redis:latest
+    image: redis:7-alpine
+    container_name: visai_redis
+    restart: unless-stopped
     ports:
       - "6379:6379"
     volumes:
       - redis_data:/data
-    command: redis-server --appendonly yes
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    networks:
+      - visai_network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
 
+  # ChromaDB for vector storage
   chromadb:
     image: chromadb/chroma:latest
+    container_name: visai_chromadb
+    restart: unless-stopped
     ports:
       - "8000:8000"
     volumes:
@@ -36,7 +79,19 @@ services:
       - CHROMA_SERVER_HOST=0.0.0.0
       - CHROMA_SERVER_HTTP_PORT=8000
       - ALLOW_RESET=TRUE
+      - ANONYMIZED_TELEMETRY=FALSE
+    networks:
+      - visai_network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/v1/heartbeat"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
 
 volumes:
   redis_data:
     driver: local
+
+networks:
+  visai_network:
+    driver: bridge

@@ -1,15 +1,29 @@
-.
-├── app
-│   ├── cookies_utils.py
-│   ├── logger_utils.py
-│   ├── main.py
-│   ├── openai_utils.py
-│   ├── prompts.py
-│   └── redis_utils.py
-├── docker-compose.yml
-├── .env
-├── Dockerfile
-├── logs
-│   └── logtest.log
-├── README.md
-├── requirements.txt
+VisAI Bot/
+├── .git/                          # Git version control directory
+├── .gitignore                     # Git ignore rules (5B, 2 lines)
+├── README.md                      # Project documentation (9.9KB, 261 lines)
+├── requirements.txt               # Python dependencies (710B, 44 lines)
+├── docker-compose.yml             # Docker services configuration (798B, 42 lines)
+├── Dockerfile                     # Docker container definition (620B, 31 lines)
+├── folder_structure.txt           # Legacy structure file (350B, 16 lines)
+│
+├── app/                           # Main application package
+│   ├── __init__.py               # Python package initializer (0B)
+│   ├── main.py                   # FastAPI application entry point (11KB, 321 lines)
+│   ├── vis_agent.py              # Core AI agent implementation (19KB, 430 lines)
+│   ├── knowledge_base.py         # Knowledge base management (13KB, 229 lines)
+│   ├── business_tools.py         # Business logic and tools (19KB, 485 lines)
+│   ├── openai_utils.py           # OpenAI API utilities (2.5KB, 89 lines)
+│   ├── redis_utils.py            # Redis database utilities (298B, 15 lines)
+│   ├── logger_utils.py           # Logging configuration (627B, 19 lines)
+│   ├── cookies_utils.py          # Cookie management utilities (462B, 20 lines)
+│   └── prompts.py                # AI prompt templates (5.2KB, 140 lines)
+│
+├── knowledge_base/                # Knowledge base storage directory
+│   └── (empty)                   # Currently no files
+│
+├── logs/                          # Application logs directory
+│   └── logtest.log               # Application log file (43KB, 516 lines)
+│
+└── chroma_data/                   # ChromaDB vector database storage
+    └── chroma.sqlite3            # ChromaDB SQLite database (144KB, 196 lines)

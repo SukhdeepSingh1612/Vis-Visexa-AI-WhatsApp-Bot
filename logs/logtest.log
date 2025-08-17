@@ -497,3 +497,349 @@ _Note: I may need more ...
 Our platform provi...
 2025-08-14 08:49:56,614 pid/1 [main.py:59] Message sent successfully to whatsapp:+918920451932
 2025-08-14 08:49:56,614 pid/1 [main.py:92] Response sent successfully
+2025-08-15 08:31:43,964 pid/1 [main.py:287] Shutting down Vis AI WhatsApp Bot...
+2025-08-15 08:33:45,995 pid/1 [main.py:264] Starting Vis AI WhatsApp Bot...
+2025-08-15 08:33:45,996 pid/1 [main.py:271] Initializing knowledge base with core knowledge...
+2025-08-15 08:33:45,996 pid/1 [main.py:278] Vis AI Bot started successfully with 32 knowledge documents
+2025-08-16 06:46:56,678 pid/1 [main.py:287] Shutting down Vis AI WhatsApp Bot...
+2025-08-16 06:47:06,778 pid/1 [main.py:264] Starting Vis AI WhatsApp Bot...
+2025-08-16 06:47:06,779 pid/1 [main.py:271] Initializing knowledge base with core knowledge...
+2025-08-16 06:47:06,779 pid/1 [main.py:278] Vis AI Bot started successfully with 32 knowledge documents
+2025-08-16 06:59:37,760 pid/1 [main.py:66] Vis AI WhatsApp endpoint triggered...
+2025-08-16 06:59:37,765 pid/1 [main.py:67] Request: <starlette.requests.Request object at 0xffff82418730>
+2025-08-16 06:59:37,765 pid/1 [main.py:68] Body: Hey
+2025-08-16 06:59:37,765 pid/1 [main.py:69] From: whatsapp:+918920451932
+2025-08-16 06:59:37,765 pid/1 [main.py:81] Processing message with Vis agent: Hey
+2025-08-16 06:59:40,298 pid/1 [main.py:83] Vis agent response: Hello! I'm Vis, your AI assistant from ViseXA. It's lovely to meet you. How may I assist you in impr...
+2025-08-16 06:59:40,845 pid/1 [main.py:59] Message sent successfully to whatsapp:+918920451932
+2025-08-16 06:59:40,846 pid/1 [main.py:92] Response sent successfully
+2025-08-16 07:59:21,477 pid/1 [main.py:287] Shutting down Vis AI WhatsApp Bot...
+2025-08-16 08:00:15,312 pid/1 [main.py:439] Starting Enhanced Vis AI WhatsApp Bot...
+2025-08-16 08:00:15,313 pid/1 [main.py:446] Initializing knowledge base with core knowledge...
+2025-08-16 08:00:15,313 pid/1 [main.py:457] Enhanced Vis AI Bot started successfully!
+2025-08-16 08:00:15,313 pid/1 [main.py:458] - Knowledge base: 32 documents
+2025-08-16 08:00:15,313 pid/1 [main.py:459] - Command system: ✅ Working
+2025-08-16 08:00:15,314 pid/1 [main.py:460] - Features: Commands, Games, Business Tools, Entertainment
+2025-08-16 08:03:05,896 pid/1 [main.py:73] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 08:03:05,919 pid/1 [main.py:74] Request: <starlette.requests.Request object at 0xffff7fdac6d0>
+2025-08-16 08:03:05,920 pid/1 [main.py:75] Body: Hey
+2025-08-16 08:03:05,920 pid/1 [main.py:76] From: whatsapp:+918920451932
+2025-08-16 08:03:05,931 pid/1 [main.py:105] Processing normal conversation: Hey
+2025-08-16 08:03:08,572 pid/1 [main.py:108] Response generated: Hello again! How can I assist you with ViseXA's AI-powered business solutions today? Whether you're ...
+2025-08-16 08:03:09,022 pid/1 [main.py:66] Message sent successfully to whatsapp:+918920451932
+2025-08-16 08:03:09,023 pid/1 [main.py:117] Response sent successfully
+2025-08-16 08:03:22,941 pid/1 [main.py:73] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 08:03:22,942 pid/1 [main.py:74] Request: <starlette.requests.Request object at 0xffff7fdacc10>
+2025-08-16 08:03:22,943 pid/1 [main.py:75] Body: /help
+2025-08-16 08:03:22,943 pid/1 [main.py:76] From: whatsapp:+918920451932
+2025-08-16 08:03:22,943 pid/1 [main.py:92] Processing command: /help
+2025-08-16 08:03:22,944 pid/1 [main.py:108] Response generated: 🤖 *Vis AI Assistant Commands*
+
+📋 *Basic Commands:*
+/help - Show this help menu
+/start - Welcome mess...
+2025-08-16 08:03:23,390 pid/1 [main.py:66] Message sent successfully to whatsapp:+918920451932
+2025-08-16 08:03:23,391 pid/1 [main.py:117] Response sent successfully
+2025-08-16 08:06:56,811 pid/1 [main.py:73] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 08:06:56,815 pid/1 [main.py:74] Request: <starlette.requests.Request object at 0xffff7fdacd00>
+2025-08-16 08:06:56,815 pid/1 [main.py:75] Body: /search weather in delhi
+2025-08-16 08:06:56,815 pid/1 [main.py:76] From: whatsapp:+918920451932
+2025-08-16 08:06:56,815 pid/1 [main.py:92] Processing command: /search weather in delhi
+2025-08-16 08:06:58,951 pid/1 [main.py:108] Response generated: 🔍 *Search Results for:* weather in delhi
+
+*1. Delhi, Delhi, India Weather Forecast - AccuWeather*
+Ho...
+2025-08-16 08:06:59,970 pid/1 [main.py:66] Message sent successfully to whatsapp:+918920451932
+2025-08-16 08:06:59,971 pid/1 [main.py:117] Response sent successfully
+2025-08-16 08:07:28,240 pid/1 [main.py:73] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 08:07:28,241 pid/1 [main.py:74] Request: <starlette.requests.Request object at 0xffff7fdac760>
+2025-08-16 08:07:28,241 pid/1 [main.py:75] Body: /pricing
+2025-08-16 08:07:28,242 pid/1 [main.py:76] From: whatsapp:+918920451932
+2025-08-16 08:07:28,242 pid/1 [main.py:92] Processing command: /pricing
+2025-08-16 08:07:28,243 pid/1 [main.py:108] Response generated: 💰 *Visexa AI Pricing Plans*
+
+🥉 *Starter Plan - $89/month*
+• Up to 1,000 API calls/month
+• 2 AI model...
+2025-08-16 08:07:28,747 pid/1 [main.py:66] Message sent successfully to whatsapp:+918920451932
+2025-08-16 08:07:28,748 pid/1 [main.py:117] Response sent successfully
+2025-08-16 08:23:25,723 pid/1 [main.py:73] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 08:23:25,729 pid/1 [main.py:74] Request: <starlette.requests.Request object at 0xffff7fdac8b0>
+2025-08-16 08:23:25,729 pid/1 [main.py:75] Body: Whats up buddy
+2025-08-16 08:23:25,730 pid/1 [main.py:76] From: whatsapp:+918920451932
+2025-08-16 08:23:25,734 pid/1 [main.py:105] Processing normal conversation: Whats up buddy
+2025-08-16 08:23:28,768 pid/1 [main.py:108] Response generated: Hello there! As your virtual AI assistant from ViseXA, I'm here to help you explore how our AI-power...
+2025-08-16 08:23:29,592 pid/1 [main.py:66] Message sent successfully to whatsapp:+918920451932
+2025-08-16 08:23:29,593 pid/1 [main.py:117] Response sent successfully
+2025-08-16 08:23:46,778 pid/1 [main.py:73] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 08:23:46,782 pid/1 [main.py:74] Request: <starlette.requests.Request object at 0xffff7fdacd90>
+2025-08-16 08:23:46,783 pid/1 [main.py:75] Body: What is my name?
+2025-08-16 08:23:46,783 pid/1 [main.py:76] From: whatsapp:+918920451932
+2025-08-16 08:23:46,787 pid/1 [main.py:105] Processing normal conversation: What is my name?
+2025-08-16 08:23:49,396 pid/1 [main.py:108] Response generated: I'm sorry but as an AI, I don't have the ability to recall personal data unless it's provided during...
+2025-08-16 08:23:49,998 pid/1 [main.py:66] Message sent successfully to whatsapp:+918920451932
+2025-08-16 08:23:49,999 pid/1 [main.py:117] Response sent successfully
+2025-08-16 08:24:04,520 pid/1 [main.py:73] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 08:24:04,520 pid/1 [main.py:74] Request: <starlette.requests.Request object at 0xffff7fdac430>
+2025-08-16 08:24:04,521 pid/1 [main.py:75] Body: My name is Sukhdeep
+2025-08-16 08:24:04,521 pid/1 [main.py:76] From: whatsapp:+918920451932
+2025-08-16 08:24:04,522 pid/1 [main.py:105] Processing normal conversation: My name is Sukhdeep
+2025-08-16 08:24:07,688 pid/1 [main.py:108] Response generated: Hello, Sukhdeep! It's a pleasure to assist you today. As a representative of ViseXA, I'm here to hel...
+2025-08-16 08:24:08,689 pid/1 [main.py:66] Message sent successfully to whatsapp:+918920451932
+2025-08-16 08:24:08,690 pid/1 [main.py:117] Response sent successfully
+2025-08-16 08:24:27,991 pid/1 [main.py:73] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 08:24:27,993 pid/1 [main.py:74] Request: <starlette.requests.Request object at 0xffff7fdac4f0>
+2025-08-16 08:24:27,993 pid/1 [main.py:75] Body: What is my name?
+2025-08-16 08:24:27,993 pid/1 [main.py:76] From: whatsapp:+918920451932
+2025-08-16 08:24:27,995 pid/1 [main.py:105] Processing normal conversation: What is my name?
+2025-08-16 08:24:30,436 pid/1 [main.py:108] Response generated: Hello again, Sukhdeep! How can I assist you further with ViseXA's AI-powered business solutions toda...
+2025-08-16 08:24:30,911 pid/1 [main.py:66] Message sent successfully to whatsapp:+918920451932
+2025-08-16 08:24:30,912 pid/1 [main.py:117] Response sent successfully
+2025-08-16 08:24:45,552 pid/1 [main.py:73] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 08:24:45,553 pid/1 [main.py:74] Request: <starlette.requests.Request object at 0xffff7fdacbb0>
+2025-08-16 08:24:45,554 pid/1 [main.py:75] Body: Whats my name
+2025-08-16 08:24:45,554 pid/1 [main.py:76] From: whatsapp:+918920451932
+2025-08-16 08:24:45,558 pid/1 [main.py:105] Processing normal conversation: Whats my name
+2025-08-16 08:24:46,658 pid/1 [main.py:108] Response generated: Your name is Sukhdeep. How can I assist you with ViseXA's services today?
+
+💡 Let me show you how Vis...
+2025-08-16 08:24:47,703 pid/1 [main.py:66] Message sent successfully to whatsapp:+918920451932
+2025-08-16 08:24:47,704 pid/1 [main.py:117] Response sent successfully
+2025-08-16 08:24:59,740 pid/1 [main.py:73] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 08:24:59,741 pid/1 [main.py:74] Request: <starlette.requests.Request object at 0xffff7fdac820>
+2025-08-16 08:24:59,742 pid/1 [main.py:75] Body: Show me
+2025-08-16 08:24:59,742 pid/1 [main.py:76] From: whatsapp:+918920451932
+2025-08-16 08:24:59,743 pid/1 [main.py:105] Processing normal conversation: Show me
+2025-08-16 08:25:04,749 pid/1 [main.py:108] Response generated: Of course, Sukhdeep! I'd be happy to show you how ViseXA can transform your business. 
+
+Our platform...
+2025-08-16 08:25:05,180 pid/1 [main.py:66] Message sent successfully to whatsapp:+918920451932
+2025-08-16 08:25:05,181 pid/1 [main.py:117] Response sent successfully
+2025-08-16 10:47:12,325 pid/1 [main.py:469] Shutting down Enhanced Vis AI WhatsApp Bot...
+2025-08-16 13:40:07,885 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:40:07,886 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:40:07,887 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:40:09,430 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:40:09,431 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:40:09,431 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:40:10,982 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:40:10,982 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:40:10,982 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:40:12,602 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:40:12,602 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:40:12,603 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:40:14,535 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:40:14,536 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:40:14,536 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:40:17,197 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:40:17,198 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:40:17,198 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:40:21,505 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:40:21,506 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:40:21,506 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:40:29,236 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:40:29,236 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:40:29,236 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:40:43,457 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:40:43,458 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:40:43,458 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:41:10,531 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:41:10,531 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:41:10,532 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:42:03,278 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:42:03,278 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:42:03,278 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:43:04,981 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:43:04,981 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:43:04,982 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:44:06,839 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:44:06,839 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:44:06,839 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:45:08,540 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:45:08,540 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:45:08,540 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:46:10,165 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:46:10,166 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:46:10,166 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:47:11,785 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:47:11,785 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:47:11,786 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:48:13,426 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:48:13,427 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:48:13,427 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:49:15,070 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:49:15,071 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:49:15,071 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:50:16,728 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:50:16,728 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:50:16,729 pid/1 [main.py:606] Error during startup: 'CommandHandler' object has no attribute 'cmd_info'
+2025-08-16 13:51:15,736 pid/1 [main.py:580] Starting Enhanced Vis AI WhatsApp Bot with Command Suggestions...
+2025-08-16 13:51:15,736 pid/1 [main.py:587] Initializing knowledge base with core knowledge...
+2025-08-16 13:51:15,737 pid/1 [main.py:599] Enhanced Vis AI Bot started successfully!
+2025-08-16 13:51:15,737 pid/1 [main.py:600] - Knowledge base: 32 documents
+2025-08-16 13:51:15,737 pid/1 [main.py:601] - Command system: ✅ Working
+2025-08-16 13:51:15,737 pid/1 [main.py:602] - Command suggestions: ✅ Active
+2025-08-16 13:51:15,738 pid/1 [main.py:603] - Features: Commands, Suggestions, Games, Business Tools, Entertainment
+2025-08-16 13:51:54,079 pid/1 [main.py:72] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 13:51:54,083 pid/1 [main.py:73] Request: <starlette.requests.Request object at 0xffff7c0ce040>
+2025-08-16 13:51:54,084 pid/1 [main.py:74] Body: Hi
+2025-08-16 13:51:54,084 pid/1 [main.py:75] From: whatsapp:+918920451932
+2025-08-16 13:51:54,108 pid/1 [main.py:119] Processing normal conversation: Hi
+2025-08-16 13:51:56,902 pid/1 [main.py:126] Response generated: Hello again, Sukhdeep! How can I further assist you with ViseXA's services today? Are you interested...
+2025-08-16 13:51:57,768 pid/1 [main.py:65] Message sent successfully to whatsapp:+918920451932
+2025-08-16 13:51:57,768 pid/1 [main.py:140] Response sent successfully
+2025-08-16 13:53:29,470 pid/1 [main.py:72] Enhanced Vis AI WhatsApp endpoint triggered...
+2025-08-16 13:53:29,473 pid/1 [main.py:73] Request: <starlette.requests.Request object at 0xffff7c08af70>
+2025-08-16 13:53:29,473 pid/1 [main.py:74] Body: /
+2025-08-16 13:53:29,474 pid/1 [main.py:75] From: whatsapp:+918920451932
+2025-08-16 13:53:29,474 pid/1 [main.py:100] Processing command suggestion request: /
+2025-08-16 13:53:29,475 pid/1 [main.py:126] Response generated: 🤖 *Vis AI Command Center*
+
+You typed "/" - here are all available commands:
+
+✨ *Popular Commands:*
+•...
+2025-08-16 13:53:30,022 pid/1 [main.py:65] Message sent successfully to whatsapp:+918920451932
+2025-08-16 13:53:30,022 pid/1 [main.py:140] Response sent successfully
+2025-08-16 14:28:48,125 pid/1 [main.py:612] Shutting down Enhanced Vis AI WhatsApp Bot...
+2025-08-16 14:55:44,847 pid/8 [main.py:621] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-16 14:55:44,848 pid/8 [main.py:628] Initializing knowledge base with core knowledge...
+2025-08-16 14:55:44,850 pid/8 [main.py:656] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-16 14:55:44,850 pid/8 [main.py:657] - Knowledge base: 32 documents
+2025-08-16 14:55:44,850 pid/8 [main.py:658] - Command system: ✅ Working
+2025-08-16 14:55:44,850 pid/8 [main.py:659] - Command suggestions: ✅ Active
+2025-08-16 14:55:44,851 pid/8 [main.py:660] - Image generation: ✅ 2 services available
+2025-08-16 14:55:44,851 pid/8 [main.py:661] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-16 14:55:44,851 pid/8 [main.py:662] - Media serving: ✅ /media endpoint active
+2025-08-16 14:55:44,851 pid/8 [main.py:663] - Features: Commands, Suggestions, Games, Business Tools, Image Generation
+2025-08-16 14:58:57,502 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-16 14:58:57,505 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff92449110>
+2025-08-16 14:58:57,506 pid/8 [main.py:72] Body: /image cat
+2025-08-16 14:58:57,506 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-16 14:58:57,506 pid/8 [main.py:100] Processing multimodal message: /image cat
+2025-08-16 14:58:58,861 pid/8 [main.py:168] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-16 14:58:58,862 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-16 14:59:10,627 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-16 14:59:10,629 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff9244a1d0>
+2025-08-16 14:59:10,629 pid/8 [main.py:72] Body: /image
+2025-08-16 14:59:10,630 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-16 14:59:10,631 pid/8 [main.py:100] Processing multimodal message: /image
+2025-08-16 14:59:11,003 pid/8 [main.py:168] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-16 14:59:11,004 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-16 14:59:24,584 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-16 14:59:24,591 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff92449a50>
+2025-08-16 14:59:24,592 pid/8 [main.py:72] Body: /
+2025-08-16 14:59:24,592 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-16 14:59:24,593 pid/8 [main.py:100] Processing multimodal message: /
+2025-08-16 14:59:24,938 pid/8 [main.py:168] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-16 14:59:24,939 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-16 14:59:47,709 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-16 14:59:47,712 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff92449e90>
+2025-08-16 14:59:47,713 pid/8 [main.py:72] Body: /image cute cat
+2025-08-16 14:59:47,714 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-16 14:59:47,714 pid/8 [main.py:100] Processing multimodal message: /image cute cat
+2025-08-16 15:00:18,051 pid/8 [main.py:168] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-16 15:00:18,054 pid/8 [main.py:170] Media included in message
+2025-08-16 15:00:18,055 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-16 15:00:50,146 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-16 15:00:50,148 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff919ba950>
+2025-08-16 15:00:50,149 pid/8 [main.py:72] Body: /help
+2025-08-16 15:00:50,150 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-16 15:00:50,150 pid/8 [main.py:100] Processing multimodal message: /help
+2025-08-16 15:00:50,511 pid/8 [main.py:168] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-16 15:00:50,516 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-16 15:11:14,040 pid/8 [main.py:672] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-16 15:11:22,170 pid/8 [main.py:621] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-16 15:11:22,171 pid/8 [main.py:628] Initializing knowledge base with core knowledge...
+2025-08-16 15:11:22,171 pid/8 [main.py:656] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-16 15:11:22,171 pid/8 [main.py:657] - Knowledge base: 32 documents
+2025-08-16 15:11:22,171 pid/8 [main.py:658] - Command system: ✅ Working
+2025-08-16 15:11:22,172 pid/8 [main.py:659] - Command suggestions: ✅ Active
+2025-08-16 15:11:22,172 pid/8 [main.py:660] - Image generation: ✅ 2 services available
+2025-08-16 15:11:22,172 pid/8 [main.py:661] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-16 15:11:22,172 pid/8 [main.py:662] - Media serving: ✅ /media endpoint active
+2025-08-16 15:11:22,172 pid/8 [main.py:663] - Features: Commands, Suggestions, Games, Business Tools, Image Generation
+2025-08-16 15:14:30,126 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-16 15:14:30,127 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff6c4ec1d0>
+2025-08-16 15:14:30,128 pid/8 [main.py:72] Body: /help
+2025-08-16 15:14:30,128 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-16 15:14:30,128 pid/8 [main.py:100] Processing multimodal message: /help
+2025-08-16 15:14:31,179 pid/8 [main.py:168] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-16 15:14:31,180 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-16 15:14:47,806 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-16 15:14:47,807 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff6c4ec510>
+2025-08-16 15:14:47,808 pid/8 [main.py:72] Body: /help
+2025-08-16 15:14:47,809 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-16 15:14:47,809 pid/8 [main.py:100] Processing multimodal message: /help
+2025-08-16 15:14:48,294 pid/8 [main.py:168] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-16 15:14:48,295 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-16 15:14:57,241 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-16 15:14:57,243 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff6c09b310>
+2025-08-16 15:14:57,244 pid/8 [main.py:72] Body: /pricing
+2025-08-16 15:14:57,244 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-16 15:14:57,245 pid/8 [main.py:100] Processing multimodal message: /pricing
+2025-08-16 15:14:57,598 pid/8 [main.py:168] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-16 15:14:57,599 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-16 18:00:07,735 pid/8 [main.py:672] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-16 18:00:19,515 pid/8 [main.py:621] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-16 18:00:19,516 pid/8 [main.py:628] Initializing knowledge base with core knowledge...
+2025-08-16 18:00:19,516 pid/8 [main.py:656] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-16 18:00:19,516 pid/8 [main.py:657] - Knowledge base: 32 documents
+2025-08-16 18:00:19,516 pid/8 [main.py:658] - Command system: ✅ Working
+2025-08-16 18:00:19,517 pid/8 [main.py:659] - Command suggestions: ✅ Active
+2025-08-16 18:00:19,517 pid/8 [main.py:660] - Image generation: ✅ 2 services available
+2025-08-16 18:00:19,517 pid/8 [main.py:661] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-16 18:00:19,517 pid/8 [main.py:662] - Media serving: ✅ /media endpoint active
+2025-08-16 18:00:19,517 pid/8 [main.py:663] - Features: Commands, Suggestions, Games, Business Tools, Image Generation
+2025-08-16 18:03:40,105 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-16 18:03:40,106 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff9aeeb110>
+2025-08-16 18:03:40,107 pid/8 [main.py:72] Body: /help
+2025-08-16 18:03:40,107 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-16 18:03:40,108 pid/8 [main.py:100] Processing multimodal message: /help
+2025-08-16 18:03:41,677 pid/8 [main.py:172] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The concatenated message body exceeds the 1600 character limit
+2025-08-16 18:03:41,678 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-16 18:57:13,520 pid/8 [main.py:672] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-16 18:57:23,535 pid/8 [main.py:621] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-16 18:57:23,535 pid/8 [main.py:628] Initializing knowledge base with core knowledge...
+2025-08-16 18:57:23,536 pid/8 [main.py:656] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-16 18:57:23,536 pid/8 [main.py:657] - Knowledge base: 32 documents
+2025-08-16 18:57:23,536 pid/8 [main.py:658] - Command system: ✅ Working
+2025-08-16 18:57:23,536 pid/8 [main.py:659] - Command suggestions: ✅ Active
+2025-08-16 18:57:23,537 pid/8 [main.py:660] - Image generation: ✅ 2 services available
+2025-08-16 18:57:23,537 pid/8 [main.py:661] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-16 18:57:23,537 pid/8 [main.py:662] - Media serving: ✅ /media endpoint active
+2025-08-16 18:57:23,537 pid/8 [main.py:663] - Features: Commands, Suggestions, Games, Business Tools, Image Generation
+2025-08-17 15:37:51,967 pid/8 [main.py:672] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-17 15:38:02,706 pid/8 [main.py:636] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-17 15:38:02,706 pid/8 [main.py:643] Initializing knowledge base with core knowledge...
+2025-08-17 15:38:02,707 pid/8 [main.py:671] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-17 15:38:02,707 pid/8 [main.py:672] - Knowledge base: 32 documents
+2025-08-17 15:38:02,707 pid/8 [main.py:673] - Command system: ✅ Working
+2025-08-17 15:38:02,707 pid/8 [main.py:674] - Command suggestions: ✅ Active
+2025-08-17 15:38:02,707 pid/8 [main.py:675] - Image generation: ✅ 2 services available
+2025-08-17 15:38:02,707 pid/8 [main.py:676] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-17 15:38:02,708 pid/8 [main.py:677] - Media serving: ✅ /media endpoint active
+2025-08-17 15:38:02,708 pid/8 [main.py:678] - Webhook endpoints: /whatsapp-endpoint, /, /webhook
+2025-08-17 15:38:02,708 pid/8 [main.py:679] - Features: Commands, Suggestions, Games, Business Tools, Image Generation
+2025-08-17 15:38:22,472 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-17 15:38:22,474 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff65963650>
+2025-08-17 15:38:22,474 pid/8 [main.py:72] Body: Hey
+2025-08-17 15:38:22,474 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-17 15:38:22,474 pid/8 [main.py:100] Processing multimodal message: Hey
+2025-08-17 15:38:26,262 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-17 15:38:26,263 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-17 15:38:36,179 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-17 15:38:36,180 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff65962050>
+2025-08-17 15:38:36,180 pid/8 [main.py:72] Body: /help
+2025-08-17 15:38:36,181 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-17 15:38:36,181 pid/8 [main.py:100] Processing multimodal message: /help
+2025-08-17 15:38:36,523 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-17 15:38:36,524 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-17 15:39:05,100 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-17 15:39:05,102 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff65280590>
+2025-08-17 15:39:05,102 pid/8 [main.py:72] Body: /draw mona lisa
+2025-08-17 15:39:05,103 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-17 15:39:05,103 pid/8 [main.py:100] Processing multimodal message: /draw mona lisa
+2025-08-17 15:39:26,171 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-17 15:39:26,172 pid/8 [main.py:182] Media included in message
+2025-08-17 15:39:26,176 pid/8 [main.py:107] Multimodal response sent successfully
