@@ -843,3 +843,141 @@ You typed "/" - here are all available commands:
 2025-08-17 15:39:26,171 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
 2025-08-17 15:39:26,172 pid/8 [main.py:182] Media included in message
 2025-08-17 15:39:26,176 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:08:13,948 pid/8 [main.py:688] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-18 07:08:21,860 pid/8 [main.py:636] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-18 07:08:21,861 pid/8 [main.py:643] Initializing knowledge base with core knowledge...
+2025-08-18 07:08:21,861 pid/8 [main.py:671] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-18 07:08:21,862 pid/8 [main.py:672] - Knowledge base: 32 documents
+2025-08-18 07:08:21,862 pid/8 [main.py:673] - Command system: ✅ Working
+2025-08-18 07:08:21,862 pid/8 [main.py:674] - Command suggestions: ✅ Active
+2025-08-18 07:08:21,862 pid/8 [main.py:675] - Image generation: ✅ 2 services available
+2025-08-18 07:08:21,862 pid/8 [main.py:676] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-18 07:08:21,862 pid/8 [main.py:677] - Media serving: ✅ /media endpoint active
+2025-08-18 07:08:21,863 pid/8 [main.py:678] - Webhook endpoints: /whatsapp-endpoint, /, /webhook
+2025-08-18 07:08:21,863 pid/8 [main.py:679] - Features: Commands, Suggestions, Games, Business Tools, Image Generation
+2025-08-18 07:08:50,995 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:08:50,997 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7e8e7550>
+2025-08-18 07:08:50,997 pid/8 [main.py:72] Body: Hey
+2025-08-18 07:08:50,997 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:08:50,998 pid/8 [main.py:100] Processing multimodal message: Hey
+2025-08-18 07:08:55,544 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:08:55,545 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:09:45,705 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:09:45,709 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7e057890>
+2025-08-18 07:09:45,709 pid/8 [main.py:72] Body: /help
+2025-08-18 07:09:45,710 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:09:45,710 pid/8 [main.py:100] Processing multimodal message: /help
+2025-08-18 07:09:46,088 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:09:46,089 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:10:05,330 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:10:05,331 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7e057890>
+2025-08-18 07:10:05,331 pid/8 [main.py:72] Body: /pricing
+2025-08-18 07:10:05,332 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:10:05,332 pid/8 [main.py:100] Processing multimodal message: /pricing
+2025-08-18 07:10:05,836 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:10:05,837 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:10:44,001 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:10:44,006 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7e8e5590>
+2025-08-18 07:10:44,006 pid/8 [main.py:72] Body: I need help in financial audit business, how can u help
+2025-08-18 07:10:44,007 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:10:44,007 pid/8 [main.py:100] Processing multimodal message: I need help in financial audit business, how can u help
+2025-08-18 07:10:55,156 pid/8 [main.py:184] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The concatenated message body exceeds the 1600 character limit
+2025-08-18 07:10:55,157 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:11:40,997 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:11:40,999 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7e8e7250>
+2025-08-18 07:11:40,999 pid/8 [main.py:72] Body: Hello?
+2025-08-18 07:11:41,000 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:11:41,000 pid/8 [main.py:100] Processing multimodal message: Hello?
+2025-08-18 07:11:45,473 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:11:45,474 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:12:21,010 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:12:21,015 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7e081250>
+2025-08-18 07:12:21,016 pid/8 [main.py:72] Body: My business is of financial audit. Help me with that
+2025-08-18 07:12:21,016 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:12:21,016 pid/8 [main.py:100] Processing multimodal message: My business is of financial audit. Help me with that
+2025-08-18 07:12:35,386 pid/8 [main.py:184] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The concatenated message body exceeds the 1600 character limit
+2025-08-18 07:12:35,387 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:12:48,141 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:12:48,144 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7e0834d0>
+2025-08-18 07:12:48,145 pid/8 [main.py:72] Body: Show me
+2025-08-18 07:12:48,145 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:12:48,145 pid/8 [main.py:100] Processing multimodal message: Show me
+2025-08-18 07:13:01,337 pid/8 [main.py:184] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The concatenated message body exceeds the 1600 character limit
+2025-08-18 07:13:01,339 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:13:53,879 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:13:53,882 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7e8e6290>
+2025-08-18 07:13:53,882 pid/8 [main.py:72] Body: /image man getting bitten by dog
+2025-08-18 07:13:53,883 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:13:53,883 pid/8 [main.py:100] Processing multimodal message: /image man getting bitten by dog
+2025-08-18 07:13:59,070 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:13:59,070 pid/8 [main.py:182] Media included in message
+2025-08-18 07:13:59,070 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:14:31,619 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:14:31,621 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7df8a850>
+2025-08-18 07:14:31,622 pid/8 [main.py:72] Body: /image angry dog
+2025-08-18 07:14:31,622 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:14:31,622 pid/8 [main.py:100] Processing multimodal message: /image angry dog
+2025-08-18 07:14:53,612 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:14:53,613 pid/8 [main.py:182] Media included in message
+2025-08-18 07:14:53,614 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:15:51,907 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:15:51,909 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7df8a790>
+2025-08-18 07:15:51,910 pid/8 [main.py:72] Body: /search who is ubc president?
+2025-08-18 07:15:51,910 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:15:51,910 pid/8 [main.py:100] Processing multimodal message: /search who is ubc president?
+2025-08-18 07:15:54,503 pid/8 [main.py:180] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:15:54,503 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:17:08,598 pid/8 [main.py:70] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:17:08,599 pid/8 [main.py:71] Request: <starlette.requests.Request object at 0xffff7df8a650>
+2025-08-18 07:17:08,600 pid/8 [main.py:72] Body: Tell me about Visexa
+2025-08-18 07:17:08,600 pid/8 [main.py:73] From: whatsapp:+918920451932
+2025-08-18 07:17:08,600 pid/8 [main.py:100] Processing multimodal message: Tell me about Visexa
+2025-08-18 07:17:20,412 pid/8 [main.py:184] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The concatenated message body exceeds the 1600 character limit
+2025-08-18 07:17:20,413 pid/8 [main.py:107] Multimodal response sent successfully
+2025-08-18 07:39:27,075 pid/8 [main.py:688] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-18 07:39:35,818 pid/8 [main.py:423] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-18 07:39:35,818 pid/8 [main.py:430] Initializing knowledge base with core knowledge...
+2025-08-18 07:39:35,819 pid/8 [main.py:453] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-18 07:39:35,819 pid/8 [main.py:454] - Knowledge base: 32 documents
+2025-08-18 07:39:35,819 pid/8 [main.py:455] - Command system: ✅ Working
+2025-08-18 07:39:35,819 pid/8 [main.py:456] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-18 07:39:35,819 pid/8 [main.py:457] - Image generation: ✅ 2 services available
+2025-08-18 07:39:35,819 pid/8 [main.py:458] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-18 07:39:35,820 pid/8 [main.py:459] - Media serving: ✅ /media endpoint active
+2025-08-18 07:39:35,820 pid/8 [main.py:460] - Features: Commands, Games, Business Tools, Image Generation, Message Optimization
+2025-08-18 07:40:44,639 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:40:44,642 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff7b901810>
+2025-08-18 07:40:44,642 pid/8 [main.py:116] Body: Hey
+2025-08-18 07:40:44,642 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-18 07:40:44,642 pid/8 [main.py:140] Processing multimodal message: Hey
+2025-08-18 07:40:46,964 pid/8 [main.py:229] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:40:46,965 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-18 07:40:59,059 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:40:59,060 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff7b902290>
+2025-08-18 07:40:59,061 pid/8 [main.py:116] Body: Tell me about visexa
+2025-08-18 07:40:59,061 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-18 07:40:59,062 pid/8 [main.py:140] Processing multimodal message: Tell me about visexa
+2025-08-18 07:41:04,042 pid/8 [main.py:229] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:41:04,043 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-18 07:41:21,326 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:41:21,330 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff7b9020d0>
+2025-08-18 07:41:21,331 pid/8 [main.py:116] Body: I’m in financial Audit
+2025-08-18 07:41:21,331 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-18 07:41:21,332 pid/8 [main.py:140] Processing multimodal message: I’m in financial Audit
+2025-08-18 07:41:31,327 pid/8 [main.py:229] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:41:31,328 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-18 07:41:56,536 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:41:56,538 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff7b047b50>
+2025-08-18 07:41:56,538 pid/8 [main.py:116] Body: /help
+2025-08-18 07:41:56,538 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-18 07:41:56,538 pid/8 [main.py:140] Processing multimodal message: /help
+2025-08-18 07:41:57,425 pid/8 [main.py:229] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:41:57,426 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-18 07:42:10,315 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-18 07:42:10,316 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff7b046010>
+2025-08-18 07:42:10,316 pid/8 [main.py:116] Body: /image cute dog
+2025-08-18 07:42:10,317 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-18 07:42:10,317 pid/8 [main.py:140] Processing multimodal message: /image cute dog
+2025-08-18 07:42:26,319 pid/8 [main.py:229] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-18 07:42:26,320 pid/8 [main.py:231] Media included in message
+2025-08-18 07:42:26,321 pid/8 [main.py:150] Multimodal response sent successfully

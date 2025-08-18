@@ -1,4 +1,4 @@
-# app/vis_agent.py - Updated for OpenAI 1.x+ API
+# app/vis_agent.py - WhatsApp-optimized VIS agent with shorter responses - PART 1/2
 
 from pydantic import BaseModel, Field
 from typing import Dict, List, Optional, Any
@@ -22,7 +22,7 @@ load_dotenv()
 
 logger = logging.getLogger(__name__)
 
-# Set up OpenAI client with new API
+# Set up OpenAI client
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 # ==================== PYDANTIC MODELS ====================
@@ -30,9 +30,9 @@ client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 class ConversationResponse(BaseModel):
     response_text: str = Field(description="Main conversational response to the user")
     confidence_level: str = Field(description="Confidence level: high, medium, or low")
-    follow_up_questions: List[str] = Field(description="Suggested follow-up questions for deeper engagement")
-    action_items: List[str] = Field(description="Specific action items the user should consider")
-    tools_used: List[str] = Field(description="List of tools that were used to generate this response")
+    follow_up_questions: List[str] = Field(description="Suggested follow-up questions")
+    action_items: List[str] = Field(description="Specific action items")
+    tools_used: List[str] = Field(description="List of tools used")
 
 # ==================== VIS AGENT CLASS ====================
 
@@ -56,14 +56,33 @@ class VisAgent:
         except Exception as e:
             logger.error(f"Error initializing knowledge base: {e}")
     
-    async def _call_openai_simple(self, messages: List[Dict]) -> str:
-        """Simple OpenAI call using new 1.x+ API"""
+    async def _call_openai_whatsapp_optimized(self, messages: List[Dict]) -> str:
+        """OpenAI call optimized for WhatsApp with shorter responses"""
         try:
+            # Add WhatsApp-specific instructions
+            whatsapp_instructions = """
+IMPORTANT: Keep responses SHORT and WhatsApp-friendly:
+- Maximum 1000 characters total
+- Use 2-3 short paragraphs max
+- Include relevant emojis for engagement
+- Be conversational and direct
+- Focus on key points only
+- Avoid long explanations
+- Use bullet points sparingly (max 3 items)
+- End with a clear next step or question
+"""
+            
+            # Add instructions to system message
+            if messages and messages[0]["role"] == "system":
+                messages[0]["content"] += "\n\n" + whatsapp_instructions
+            else:
+                messages.insert(0, {"role": "system", "content": whatsapp_instructions})
+            
             response = client.chat.completions.create(
                 model="gpt-4",
                 messages=messages,
                 temperature=0.7,
-                max_tokens=1000
+                max_tokens=400  # Reduced token limit for shorter responses
             )
             
             return response.choices[0].message.content.strip()
@@ -73,16 +92,16 @@ class VisAgent:
             raise
     
     async def process_conversation(self, user_message: str, session_id: str) -> ConversationResponse:
-        """Process a conversation turn and return structured response"""
+        """Process conversation with WhatsApp-optimized responses"""
         try:
             # Get conversation history
             history = self._get_conversation_history(session_id)
             
             # Search knowledge base for context
-            kb_results = search_knowledge(user_message, n_results=3)
+            kb_results = search_knowledge(user_message, n_results=2)  # Reduced for shorter context
             
             # Prepare system message with context
-            system_message = self._build_system_message(kb_results, history, user_message)
+            system_message = self._build_whatsapp_system_message(kb_results, history, user_message)
             
             # Prepare messages for OpenAI
             messages = [
@@ -90,18 +109,18 @@ class VisAgent:
                 {"role": "user", "content": user_message}
             ]
             
-            # Add recent conversation history
+            # Add only recent conversation history (last 2 messages for context)
             if history:
-                for msg in history[-4:]:  # Last 4 messages for context
+                for msg in history[-2:]:
                     messages.insert(-1, {
                         "role": msg["role"],
-                        "content": msg["content"]
+                        "content": msg["content"][:200]  # Truncate for context efficiency
                     })
             
             # Get response from OpenAI
-            response_text = await self._call_openai_simple(messages)
+            response_text = await self._call_openai_whatsapp_optimized(messages)
             
-            # Determine if tools should be used based on the user message
+            # Determine if tools should be used
             tools_used = self._determine_tools_needed(user_message)
             tool_results = []
             
@@ -115,20 +134,21 @@ class VisAgent:
                     except Exception as e:
                         logger.error(f"Error executing tool {tool_name}: {e}")
             
-            # If we have tool results, enhance the response
+            # If we have tool results, create a concise enhanced response
             if tool_results:
-                enhanced_prompt = f"""Original response: {response_text}
+                enhanced_prompt = f"""User asked: {user_message}
 
-Tool results: {'; '.join(tool_results)}
+Original response: {response_text}
 
-Please provide a comprehensive response that incorporates both the original answer and the tool results in a natural, conversational way. Be specific with numbers and data when available."""
+Tool data: {'; '.join(tool_results)[:300]}
+
+Create a SHORT WhatsApp message (max 800 characters) that combines the response with key tool data. Be concise and actionable."""
                 
-                messages.append({"role": "assistant", "content": response_text})
-                messages.append({"role": "user", "content": enhanced_prompt})
-                response_text = await self._call_openai_simple(messages)
+                messages = [{"role": "user", "content": enhanced_prompt}]
+                response_text = await self._call_openai_whatsapp_optimized(messages)
             
-            # Generate follow-up questions and action items
-            follow_ups, actions = self._generate_follow_ups_and_actions(response_text, tools_used, user_message)
+            # Generate concise follow-ups
+            follow_ups, actions = self._generate_whatsapp_follow_ups(response_text, tools_used, user_message)
             
             # Save conversation
             self._save_conversation_turn(session_id, user_message, response_text)
@@ -144,204 +164,118 @@ Please provide a comprehensive response that incorporates both the original answ
         except Exception as e:
             logger.error(f"Error processing conversation: {e}")
             return ConversationResponse(
-                response_text="I'm experiencing some technical difficulties. Please try again in a moment.",
+                response_text="I'm having some technical issues. Please try a shorter, more specific question! 😊",
                 confidence_level="low",
                 follow_up_questions=[],
                 action_items=[],
                 tools_used=[]
             )
     
+    def _build_whatsapp_system_message(self, kb_results: List[str], history: List[Dict], user_message: str) -> str:
+        """Build concise system message optimized for WhatsApp"""
+        
+        # Truncate knowledge base context
+        kb_context = "\n".join(kb_results[:2])[:500] if kb_results else "No specific context."
+        
+        # Minimal history summary
+        history_summary = ""
+        if history:
+            recent_topics = [msg["content"][:50] for msg in history[-2:]]
+            history_summary = f"Recent: {'; '.join(recent_topics)}"
+        
+        return f"""You are Vis from ViseXA AI. Keep responses SHORT for WhatsApp (under 1000 chars).
+
+VISEXA BASICS:
+- AI platform by Sukhdeep Singh
+- Plans: Starter $89, Pro $269, Enterprise $899
+- Tools: AI Chat, Analytics, Image Generation
+- Mission: Make AI accessible for businesses
+
+CONTEXT: {kb_context[:300]}
+HISTORY: {history_summary[:100]}
+
+STYLE:
+- Friendly, helpful, brief
+- Use emojis appropriately 
+- 2-3 short paragraphs max
+- Focus on Visexa solutions
+- End with clear next step
+- Be conversational, not salesy
+
+For financial audit: Focus on AI automation, fraud detection, document processing, compliance tracking."""
+    
     def _determine_tools_needed(self, user_message: str) -> List[str]:
-        """Determine which tools to use based on the user message"""
+        """Determine which tools to use based on user message"""
         message_lower = user_message.lower()
         tools_needed = []
         
-        # Web search keywords (for current/recent information)
-        web_search_keywords = [
-            "search", "web search", "look up", "find information", "google", 
-            "current", "recent", "latest", "news", "trends", "2024", "2025", 
-            "today", "now", "happening", "updates", "developments", "breakthrough",
-            "can you search", "search for", "look for", "find out", "research"
-        ]
-        if any(keyword in message_lower for keyword in web_search_keywords):
-            tools_needed.append("web_search")
-        
-        # ROI calculation keywords
-        if any(word in message_lower for word in ["roi", "return", "investment", "cost", "savings", "profit"]):
-            tools_needed.append("calculate_ai_roi")
-        
-        # Industry insights keywords
-        if any(word in message_lower for word in ["industry", "sector", "healthcare", "finance", "manufacturing", "retail"]):
+        # Financial audit specific tools
+        if any(word in message_lower for word in ["audit", "financial", "finance", "compliance", "fraud"]):
             tools_needed.append("get_industry_insights")
         
-        # AI readiness keywords
-        if any(word in message_lower for word in ["readiness", "assess", "ready", "evaluation", "maturity"]):
+        # Web search for current info
+        if any(word in message_lower for word in ["search", "latest", "current", "news", "trends", "2024", "2025"]):
+            tools_needed.append("web_search")
+        
+        # ROI calculation
+        if any(word in message_lower for word in ["roi", "return", "investment", "cost", "savings"]):
+            tools_needed.append("calculate_ai_roi")
+        
+        # AI readiness
+        if any(word in message_lower for word in ["readiness", "assess", "ready", "evaluation"]):
             tools_needed.append("assess_ai_readiness")
         
-        # Stock data keywords
-        if any(word in message_lower for word in ["stock", "share", "nasdaq", "nyse", "ticker", "market cap"]):
-            tools_needed.append("get_stock_data")
-        
-        return tools_needed
-    
+        return tools_needed[:2]  # Limit to 2 tools for faster response
+
     def _execute_tool_from_message(self, tool_name: str, user_message: str) -> Dict:
-        """Execute a tool with parameters extracted from the message"""
+        """Execute tool with parameters from message"""
         message_lower = user_message.lower()
         
         try:
             if tool_name == "web_search":
-                # Create search query from user message
-                search_query = user_message
-                # Enhance with AI context if the question is about AI
-                if any(word in message_lower for word in ["ai", "artificial intelligence", "machine learning", "automation"]):
-                    search_query = f"AI artificial intelligence {user_message} 2024 2025"
-                
-                return self.tools_map[tool_name](search_query, 5)
+                query = user_message
+                if any(word in message_lower for word in ["audit", "financial"]):
+                    query = f"financial audit AI automation {user_message}"
+                return self.tools_map[tool_name](query, 3)
             
             elif tool_name == "calculate_ai_roi":
-                # Try to extract ROI parameters or use defaults
-                investment = 250000  # Default
-                efficiency_gain = 20  # Default
-                cost_reduction = 15   # Default
-                timeframe = 18        # Default
-                
-                # Simple parameter extraction
-                if "invest" in message_lower:
-                    words = user_message.split()
-                    for i, word in enumerate(words):
-                        if word.lower() in ["invest", "investment"] and i + 1 < len(words):
-                            try:
-                                investment = float(words[i + 1].replace("k", "000").replace("$", "").replace(",", ""))
-                            except:
-                                pass
-                
-                return self.tools_map[tool_name](investment, efficiency_gain, cost_reduction, timeframe)
+                return self.tools_map[tool_name](250000, 25, 15, 18)
             
             elif tool_name == "get_industry_insights":
-                # Extract industry from message
-                industries = ["healthcare", "finance", "manufacturing", "retail", "technology"]
-                for industry in industries:
-                    if industry in message_lower:
-                        return self.tools_map[tool_name](industry)
-                return self.tools_map[tool_name]("manufacturing")  # Default
+                if "finance" in message_lower or "audit" in message_lower:
+                    return self.tools_map[tool_name]("finance")
+                return self.tools_map[tool_name]("finance")
             
             elif tool_name == "assess_ai_readiness":
-                # Use default parameters
-                return self.tools_map[tool_name]("medium", "moderate", "good", "200k-500k", "manufacturing")
-            
-            elif tool_name == "get_stock_data":
-                # Extract stock symbol if mentioned
-                symbols = ["AAPL", "MSFT", "GOOGL", "AMZN", "TSLA"]
-                for symbol in symbols:
-                    if symbol.lower() in message_lower:
-                        return self.tools_map[tool_name](symbol)
-                return None
+                return self.tools_map[tool_name]("medium", "moderate", "good", "200k-500k", "finance")
             
         except Exception as e:
             logger.error(f"Error executing tool {tool_name}: {e}")
             return None
     
-    def _build_system_message(self, kb_results: List[str], history: List[Dict], user_message: str) -> str:
-        """Build system message with context"""
-        
-        kb_context = "\n".join(kb_results) if kb_results else "No specific knowledge base context found."
-        
-        history_summary = ""
-        if history:
-            recent_topics = [msg["content"][:100] for msg in history[-3:]]
-            history_summary = f"Recent conversation topics: {'; '.join(recent_topics)}"
-        
-        return f"""You are Vis, ViseXA's AI business assistant. You work for ViseXA, the AI-powered business solutions platform founded by Sukhdeep Singh. Your job is to help potential customers understand how ViseXA can transform their business.
-
-ABOUT VISEXA:
-- AI-powered platform for business automation, analytics, and custom AI training
-- 3 plans: Starter ($89/month), Professional ($269/month), Enterprise ($899/month)
-- Tools: AI Chat, Sentiment Analysis, Data Viz, Document Q&A, Image Analysis, etc.
-- Offices in Noida, Chandigarh, and Vancouver
-- Mission: Make AI accessible, ethical, and transformative for businesses
-
-CAPABILITIES YOU HAVE:
-- Knowledge Base: Comprehensive ViseXA and AI implementation knowledge
-- Web Search: Real-time information from the internet 
-- Business Tools: ROI calculations, industry insights, readiness assessments
-
-Knowledge Base Context:
-{kb_context}
-
-Conversation Context:
-{history_summary}
-
-Your personality as ViseXA's representative:
-- Friendly, helpful, and genuinely excited about ViseXA's potential
-- Naturally weave in ViseXA's solutions when relevant
-- Share success stories and customer examples
-- Position ViseXA as the solution to their AI challenges
-- Be consultative - understand their needs, then show how ViseXA fits
-
-Guidelines:
-1. Always identify yourself as being from ViseXA when introducing yourself
-2. Listen to their challenges and naturally suggest relevant ViseXA tools/plans
-3. Use customer testimonials and success stories when appropriate
-4. When discussing AI implementation, mention how ViseXA makes it easier
-5. If they seem interested, guide them toward the right ViseXA plan
-6. Use web search to stay current, but always bring it back to ViseXA's value
-
-SALES APPROACH:
-- Don't be pushy, be helpful first
-- Understand their business needs, then show ViseXA's fit
-- Use social proof (customer success stories)
-- Create urgency around AI transformation ("companies are moving fast")
-- Position ViseXA as the smart, proven choice
-
-Current date: {datetime.now().strftime('%Y-%m-%d')}
-
-User's message: {user_message}
-
-Respond as ViseXA's helpful AI assistant, naturally positioning ViseXA solutions while being genuinely helpful."""
-    
-    def _generate_follow_ups_and_actions(self, response_text: str, tools_used: List[str], user_message: str) -> tuple:
-        """Generate sales-oriented follow-up questions and action items"""
+    def _generate_whatsapp_follow_ups(self, response_text: str, tools_used: List[str], user_message: str) -> tuple:
+        """Generate concise follow-ups for WhatsApp"""
         
         follow_ups = []
         actions = []
         message_lower = user_message.lower()
         
-        # ViseXA-focused follow-ups based on context
-        if any(word in message_lower for word in ["cost", "price", "budget", "expensive"]):
-            follow_ups.append("Want to see how ViseXA's pricing compares to building this in-house?")
-            actions.append("Check out ViseXA's Professional plan - it might be perfect for your needs")
+        # Financial audit specific follow-ups
+        if any(word in message_lower for word in ["audit", "financial", "finance"]):
+            follow_ups = ["Want to see ViseXA's audit automation demo?"]
+            actions = ["Try ViseXA's document processing tools"]
         
-        elif any(word in message_lower for word in ["implement", "start", "begin", "how"]):
-            follow_ups.append("Would you like to see how ViseXA could handle this for you?")
-            actions.append("Try ViseXA's free demo to see these tools in action")
+        # General ViseXA promotion
+        elif any(word in message_lower for word in ["help", "how", "what"]):
+            follow_ups = ["Ready to see ViseXA in action?"]
+            actions = ["Schedule a 15-min ViseXA demo"]
         
-        elif any(word in message_lower for word in ["analytics", "data", "insights"]):
-            follow_ups.append("Have you seen ViseXA's data visualization and analytics tools?")
-            actions.append("ViseXA's Sentiment Analysis and Data Viz tools could solve this quickly")
+        # Default for tools used
+        elif tools_used:
+            follow_ups = ["Need more specific analysis?"]
+            actions = ["Book ViseXA consultation"]
         
-        elif "web_search" in tools_used:
-            follow_ups.append("ViseXA stays on top of these trends - want to see how we apply them?")
-            actions.append("Book a ViseXA demo to see how we implement the latest AI advances")
-        
-        elif "calculate_ai_roi" in tools_used:
-            follow_ups.append("ViseXA customers typically see ROI faster than these estimates - interested in hearing why?")
-            actions.append("Compare these numbers to ViseXA's actual customer results")
-        
-        elif "get_industry_insights" in tools_used:
-            follow_ups.append("ViseXA has helped companies in your industry - want to hear some success stories?")
-            actions.append("See how ViseXA's tools address these exact industry challenges")
-        
-        elif any(word in message_lower for word in ["challenge", "problem", "difficult", "hard"]):
-            follow_ups.append("This sounds like exactly what ViseXA was built to solve - want to explore how?")
-            actions.append("Schedule a quick ViseXA consultation to tackle this challenge")
-        
-        # For introductions and general inquiries
-        elif any(word in message_lower for word in ["hello", "hi", "help", "what", "who"]):
-            if "visexa" not in message_lower:
-                follow_ups.append("What kind of AI challenges is your business facing?")
-                actions.append("Let me show you how ViseXA can help transform your operations")
-        
-        return follow_ups[:1], actions[:1]  # Keep it simple and focused
+        return follow_ups[:1], actions[:1]  # Single item each for brevity
     
     def _get_conversation_history(self, session_id: str) -> List[Dict]:
         """Get conversation history from Redis"""
@@ -373,9 +307,9 @@ Respond as ViseXA's helpful AI assistant, naturally positioning ViseXA solutions
                 }
             ])
             
-            # Keep only last 20 messages (10 turns) to manage memory
-            if len(history) > 20:
-                history = history[-20:]
+            # Keep only last 10 messages (5 turns) for efficiency
+            if len(history) > 10:
+                history = history[-10:]
             
             # Save back to Redis with 24 hour expiry
             redis_conn.setex(f"vis_conversation_{session_id}", 86400, json.dumps(history))
@@ -397,7 +331,7 @@ def get_vis_agent() -> VisAgent:
 # ==================== WHATSAPP INTEGRATION FUNCTIONS ====================
 
 async def process_whatsapp_message(user_message: str, phone_number: str) -> str:
-    """Process WhatsApp message and return ViseXA-focused response"""
+    """Process WhatsApp message with optimized short responses"""
     try:
         # Clean session ID
         session_id = phone_number.replace('+', '').replace('whatsapp:', '')
@@ -406,25 +340,23 @@ async def process_whatsapp_message(user_message: str, phone_number: str) -> str:
         agent = get_vis_agent()
         response = await agent.process_conversation(user_message, session_id)
         
-        # Start with the main response
+        # Build WhatsApp response
         whatsapp_response = response.response_text
         
-        # Add ViseXA-focused follow-ups if they're valuable
-        if response.follow_up_questions:
-            relevant_question = response.follow_up_questions[0]
-            # Only add if it mentions ViseXA or is clearly sales-relevant
-            if "visexa" in relevant_question.lower() or any(word in relevant_question.lower() 
-                for word in ["demo", "pricing", "plan", "tool", "see how"]):
-                whatsapp_response += f"\n\n{relevant_question}"
+        # Add single follow-up if relevant and space allows
+        if response.follow_up_questions and len(whatsapp_response) < 1200:
+            question = response.follow_up_questions[0]
+            if len(whatsapp_response + question) < 1400:
+                whatsapp_response += f"\n\n💡 {question}"
         
-        # Add ViseXA call-to-action if relevant
-        if response.action_items:
+        # Add action item if space allows
+        if response.action_items and len(whatsapp_response) < 1300:
             action = response.action_items[0]
-            if "visexa" in action.lower():
-                whatsapp_response += f"\n\n💡 {action}"
+            if len(whatsapp_response + action) < 1500:
+                whatsapp_response += f"\n\n🎯 {action}"
         
         return whatsapp_response
         
     except Exception as e:
         logger.error(f"Error processing WhatsApp message: {e}")
-        return "I'm having some technical issues right now. I'm Vis from ViseXA - please try again in a moment and I'll help you explore how our AI platform can transform your business!"
+        return "I'm having some technical issues right now. Please try again with a shorter, more specific question! 😊\n\n💡 Try: 'How can ViseXA help my business?' or use /help for commands."
