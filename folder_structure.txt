@@ -1,29 +1,41 @@
-VisAI Bot/
-├── .git/                          # Git version control directory
-├── .gitignore                     # Git ignore rules (5B, 2 lines)
-├── README.md                      # Project documentation (9.9KB, 261 lines)
-├── requirements.txt               # Python dependencies (710B, 44 lines)
-├── docker-compose.yml             # Docker services configuration (798B, 42 lines)
-├── Dockerfile                     # Docker container definition (620B, 31 lines)
-├── folder_structure.txt           # Legacy structure file (350B, 16 lines)
-│
-├── app/                           # Main application package
-│   ├── __init__.py               # Python package initializer (0B)
-│   ├── main.py                   # FastAPI application entry point (11KB, 321 lines)
-│   ├── vis_agent.py              # Core AI agent implementation (19KB, 430 lines)
-│   ├── knowledge_base.py         # Knowledge base management (13KB, 229 lines)
-│   ├── business_tools.py         # Business logic and tools (19KB, 485 lines)
-│   ├── openai_utils.py           # OpenAI API utilities (2.5KB, 89 lines)
-│   ├── redis_utils.py            # Redis database utilities (298B, 15 lines)
-│   ├── logger_utils.py           # Logging configuration (627B, 19 lines)
-│   ├── cookies_utils.py          # Cookie management utilities (462B, 20 lines)
-│   └── prompts.py                # AI prompt templates (5.2KB, 140 lines)
-│
-├── knowledge_base/                # Knowledge base storage directory
-│   └── (empty)                   # Currently no files
-│
-├── logs/                          # Application logs directory
-│   └── logtest.log               # Application log file (43KB, 516 lines)
-│
-└── chroma_data/                   # ChromaDB vector database storage
-    └── chroma.sqlite3            # ChromaDB SQLite database (144KB, 196 lines)
+Vis-Visexa-AI-WhatsApp-Bot/
+  - app/
+    - __init__.py
+    - business_tools.py
+    - command_handler.py
+    - cookies_utils.py
+    - flight_api.py
+    - flight_command_handler.py
+    - flight_formatter.py
+    - flight_tool.py
+    - image_generation.py
+    - knowledge_base.py
+    - logger_utils.py
+    - main.py
+    - multimodal_handler.py
+    - openai_utils.py
+    - prompts.py
+    - redis_utils.py
+    - twilio_service.py
+    - vis_agent.py
+  - chroma_data/
+    - chroma.sqlite3
+  - docker-compose.yml
+  - Dockerfile
+  - folder_structure.txt
+  - generated_images/
+    - angry_dog_baf2d5d7.png
+    - cute_cat_995cb80b.png
+    - cute_dog_d8ed7bdd.png
+    - dragon_de25c1fc.png
+    - man_getting_bitten_b_2bc78294.png
+    - mona_lisa_461d59e0.png
+    - openai_a_robot_20250822_055900.png
+    - openai_an_image_of_a_pig_20250821_074845.png
+    - openai_sunset_20250821_085245.png
+  - knowledge_base/
+  - logs/
+    - logtest.log
+  - media/
+  - README.md
+  - requirements.txt
