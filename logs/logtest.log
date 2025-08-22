@@ -981,3 +981,514 @@ You typed "/" - here are all available commands:
 2025-08-18 07:42:26,319 pid/8 [main.py:229] Multimodal message sent successfully to whatsapp:+918920451932
 2025-08-18 07:42:26,320 pid/8 [main.py:231] Media included in message
 2025-08-18 07:42:26,321 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 09:45:57,068 pid/8 [main.py:423] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 09:45:57,069 pid/8 [main.py:430] Initializing knowledge base with core knowledge...
+2025-08-20 09:45:57,069 pid/8 [main.py:453] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-20 09:45:57,069 pid/8 [main.py:454] - Knowledge base: 32 documents
+2025-08-20 09:45:57,069 pid/8 [main.py:455] - Command system: ✅ Working
+2025-08-20 09:45:57,070 pid/8 [main.py:456] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 09:45:57,070 pid/8 [main.py:457] - Image generation: ✅ 2 services available
+2025-08-20 09:45:57,070 pid/8 [main.py:458] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 09:45:57,070 pid/8 [main.py:459] - Media serving: ✅ /media endpoint active
+2025-08-20 09:45:57,070 pid/8 [main.py:460] - Features: Commands, Games, Business Tools, Image Generation, Message Optimization
+2025-08-20 09:47:22,985 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 09:47:22,991 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff6180a1d0>
+2025-08-20 09:47:22,991 pid/8 [main.py:116] Body: Hey
+2025-08-20 09:47:22,991 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 09:47:22,991 pid/8 [main.py:140] Processing multimodal message: Hey
+2025-08-20 09:47:25,878 pid/8 [main.py:235] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The 'From' number whatsapp:+14155238886 is not a valid phone number, shortcode, or alphanumeric sender ID.
+2025-08-20 09:47:25,879 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 09:47:46,686 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 09:47:46,689 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff6180a810>
+2025-08-20 09:47:46,689 pid/8 [main.py:116] Body: Hi
+2025-08-20 09:47:46,690 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 09:47:46,690 pid/8 [main.py:140] Processing multimodal message: Hi
+2025-08-20 09:47:48,429 pid/8 [main.py:235] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The 'From' number whatsapp:+14155238886 is not a valid phone number, shortcode, or alphanumeric sender ID.
+2025-08-20 09:47:48,430 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 09:52:32,148 pid/8 [main.py:469] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 09:52:42,007 pid/8 [main.py:423] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 09:52:42,007 pid/8 [main.py:430] Initializing knowledge base with core knowledge...
+2025-08-20 09:52:42,008 pid/8 [main.py:453] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-20 09:52:42,008 pid/8 [main.py:454] - Knowledge base: 32 documents
+2025-08-20 09:52:42,008 pid/8 [main.py:455] - Command system: ✅ Working
+2025-08-20 09:52:42,008 pid/8 [main.py:456] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 09:52:42,008 pid/8 [main.py:457] - Image generation: ✅ 2 services available
+2025-08-20 09:52:42,008 pid/8 [main.py:458] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 09:52:42,008 pid/8 [main.py:459] - Media serving: ✅ /media endpoint active
+2025-08-20 09:52:42,008 pid/8 [main.py:460] - Features: Commands, Games, Business Tools, Image Generation, Message Optimization
+2025-08-20 09:52:54,015 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 09:52:54,017 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff718fd590>
+2025-08-20 09:52:54,018 pid/8 [main.py:116] Body: Hey
+2025-08-20 09:52:54,018 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 09:52:54,019 pid/8 [main.py:140] Processing multimodal message: Hey
+2025-08-20 09:52:57,948 pid/8 [main.py:235] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The 'From' number whatsapp:+14155238886 is not a valid phone number, shortcode, or alphanumeric sender ID.
+2025-08-20 09:52:57,952 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 09:53:32,534 pid/8 [main.py:469] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 09:53:40,519 pid/8 [main.py:423] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 09:53:40,519 pid/8 [main.py:430] Initializing knowledge base with core knowledge...
+2025-08-20 09:53:40,520 pid/8 [main.py:453] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-20 09:53:40,520 pid/8 [main.py:454] - Knowledge base: 32 documents
+2025-08-20 09:53:40,520 pid/8 [main.py:455] - Command system: ✅ Working
+2025-08-20 09:53:40,520 pid/8 [main.py:456] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 09:53:40,520 pid/8 [main.py:457] - Image generation: ✅ 2 services available
+2025-08-20 09:53:40,520 pid/8 [main.py:458] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 09:53:40,521 pid/8 [main.py:459] - Media serving: ✅ /media endpoint active
+2025-08-20 09:53:40,521 pid/8 [main.py:460] - Features: Commands, Games, Business Tools, Image Generation, Message Optimization
+2025-08-20 09:54:14,401 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 09:54:14,402 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff7640dd10>
+2025-08-20 09:54:14,402 pid/8 [main.py:116] Body: Hi
+2025-08-20 09:54:14,402 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 09:54:14,403 pid/8 [main.py:140] Processing multimodal message: Hi
+2025-08-20 09:54:17,034 pid/8 [main.py:235] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The 'From' number whatsapp:+14155238886 is not a valid phone number, shortcode, or alphanumeric sender ID.
+2025-08-20 09:54:17,035 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 09:54:28,419 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 09:54:28,423 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff7640d790>
+2025-08-20 09:54:28,424 pid/8 [main.py:116] Body: Hey
+2025-08-20 09:54:28,424 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 09:54:28,425 pid/8 [main.py:140] Processing multimodal message: Hey
+2025-08-20 09:54:31,073 pid/8 [main.py:235] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The 'From' number whatsapp:+14155238886 is not a valid phone number, shortcode, or alphanumeric sender ID.
+2025-08-20 09:54:31,074 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 09:57:55,633 pid/8 [main.py:469] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 09:58:06,856 pid/8 [main.py:423] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 09:58:06,857 pid/8 [main.py:430] Initializing knowledge base with core knowledge...
+2025-08-20 09:58:06,858 pid/8 [main.py:453] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-20 09:58:06,859 pid/8 [main.py:454] - Knowledge base: 32 documents
+2025-08-20 09:58:06,859 pid/8 [main.py:455] - Command system: ✅ Working
+2025-08-20 09:58:06,862 pid/8 [main.py:456] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 09:58:06,862 pid/8 [main.py:457] - Image generation: ✅ 2 services available
+2025-08-20 09:58:06,862 pid/8 [main.py:458] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 09:58:06,862 pid/8 [main.py:459] - Media serving: ✅ /media endpoint active
+2025-08-20 09:58:06,862 pid/8 [main.py:460] - Features: Commands, Games, Business Tools, Image Generation, Message Optimization
+2025-08-20 09:58:25,631 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 09:58:25,634 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff69e09410>
+2025-08-20 09:58:25,634 pid/8 [main.py:116] Body: Hello
+2025-08-20 09:58:25,634 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 09:58:25,635 pid/8 [main.py:140] Processing multimodal message: Hello
+2025-08-20 09:58:27,859 pid/8 [main.py:235] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The 'From' number whatsapp:+14155238886 is not a valid phone number, shortcode, or alphanumeric sender ID.
+2025-08-20 09:58:27,859 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 09:58:32,126 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 09:58:32,127 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff69e09d90>
+2025-08-20 09:58:32,127 pid/8 [main.py:116] Body: Hi
+2025-08-20 09:58:32,127 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 09:58:32,128 pid/8 [main.py:140] Processing multimodal message: Hi
+2025-08-20 09:58:33,953 pid/8 [main.py:235] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The 'From' number whatsapp:+14155238886 is not a valid phone number, shortcode, or alphanumeric sender ID.
+2025-08-20 09:58:33,954 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 09:59:15,196 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 09:59:15,197 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff69e09b50>
+2025-08-20 09:59:15,198 pid/8 [main.py:116] Body: Confirm
+2025-08-20 09:59:15,198 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 09:59:15,198 pid/8 [main.py:140] Processing multimodal message: Confirm
+2025-08-20 09:59:17,755 pid/8 [main.py:235] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The 'From' number whatsapp:+14155238886 is not a valid phone number, shortcode, or alphanumeric sender ID.
+2025-08-20 09:59:17,755 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 09:59:20,975 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 09:59:20,976 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff69e08a10>
+2025-08-20 09:59:20,976 pid/8 [main.py:116] Body: Heyyy
+2025-08-20 09:59:20,976 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 09:59:20,976 pid/8 [main.py:140] Processing multimodal message: Heyyy
+2025-08-20 09:59:22,758 pid/8 [main.py:235] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The 'From' number whatsapp:+14155238886 is not a valid phone number, shortcode, or alphanumeric sender ID.
+2025-08-20 09:59:22,759 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 09:59:30,175 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 09:59:30,177 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff6962e110>
+2025-08-20 09:59:30,178 pid/8 [main.py:116] Body: Hi yo
+2025-08-20 09:59:30,178 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 09:59:30,178 pid/8 [main.py:140] Processing multimodal message: Hi yo
+2025-08-20 09:59:33,599 pid/8 [main.py:235] Failed to send multimodal message: Twilio error: HTTP 400 error: Unable to create record: The 'From' number whatsapp:+14155238886 is not a valid phone number, shortcode, or alphanumeric sender ID.
+2025-08-20 09:59:33,600 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 10:07:35,383 pid/8 [main.py:469] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 10:07:44,767 pid/8 [main.py:423] Starting Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 10:07:44,767 pid/8 [main.py:430] Initializing knowledge base with core knowledge...
+2025-08-20 10:07:44,767 pid/8 [main.py:453] Enhanced Multimodal Vis AI Bot started successfully!
+2025-08-20 10:07:44,767 pid/8 [main.py:454] - Knowledge base: 32 documents
+2025-08-20 10:07:44,767 pid/8 [main.py:455] - Command system: ✅ Working
+2025-08-20 10:07:44,767 pid/8 [main.py:456] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 10:07:44,768 pid/8 [main.py:457] - Image generation: ✅ 2 services available
+2025-08-20 10:07:44,768 pid/8 [main.py:458] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 10:07:44,768 pid/8 [main.py:459] - Media serving: ✅ /media endpoint active
+2025-08-20 10:07:44,768 pid/8 [main.py:460] - Features: Commands, Games, Business Tools, Image Generation, Message Optimization
+2025-08-20 10:07:52,271 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 10:07:52,272 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff8e7012d0>
+2025-08-20 10:07:52,273 pid/8 [main.py:116] Body: Hi yo
+2025-08-20 10:07:52,273 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 10:07:52,273 pid/8 [main.py:140] Processing multimodal message: Hi yo
+2025-08-20 10:07:55,761 pid/8 [main.py:229] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-20 10:07:55,763 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 10:08:04,661 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 10:08:04,662 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff8e7012d0>
+2025-08-20 10:08:04,663 pid/8 [main.py:116] Body: Hey
+2025-08-20 10:08:04,663 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 10:08:04,663 pid/8 [main.py:140] Processing multimodal message: Hey
+2025-08-20 10:08:07,151 pid/8 [main.py:229] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-20 10:08:07,153 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 10:08:16,147 pid/8 [main.py:114] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 10:08:16,151 pid/8 [main.py:115] Request: <starlette.requests.Request object at 0xffff8e700410>
+2025-08-20 10:08:16,152 pid/8 [main.py:116] Body: /image dragon
+2025-08-20 10:08:16,152 pid/8 [main.py:117] From: whatsapp:+918920451932
+2025-08-20 10:08:16,152 pid/8 [main.py:140] Processing multimodal message: /image dragon
+2025-08-20 10:08:41,524 pid/8 [main.py:229] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-20 10:08:41,528 pid/8 [main.py:231] Media included in message
+2025-08-20 10:08:41,528 pid/8 [main.py:150] Multimodal response sent successfully
+2025-08-20 12:46:24,994 pid/8 [main.py:469] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 12:50:35,556 pid/8 [main.py:581] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 12:50:35,557 pid/8 [main.py:588] Initializing knowledge base with core knowledge...
+2025-08-20 12:50:35,557 pid/8 [main.py:615] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 12:50:35,558 pid/8 [main.py:616] - Knowledge base: 32 documents
+2025-08-20 12:50:35,558 pid/8 [main.py:617] - Command system: ✅ Working
+2025-08-20 12:50:35,558 pid/8 [main.py:618] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 12:50:35,558 pid/8 [main.py:619] - Image generation: ✅ 2 services available
+2025-08-20 12:50:35,558 pid/8 [main.py:620] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 12:50:35,558 pid/8 [main.py:621] - Flight Status API: ✅ configured
+2025-08-20 12:50:35,558 pid/8 [main.py:622] - Media serving: ✅ /media endpoint active
+2025-08-20 12:50:35,558 pid/8 [main.py:623] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 12:51:15,160 pid/8 [main.py:117] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 12:51:15,162 pid/8 [main.py:118] Request: <starlette.requests.Request object at 0xffff9b7e8510>
+2025-08-20 12:51:15,165 pid/8 [main.py:124] Body: Hey
+2025-08-20 12:51:15,165 pid/8 [main.py:125] From: whatsapp:+918920451932
+2025-08-20 12:51:15,167 pid/8 [main.py:218] Error in whatsapp_webhook: handle_game_or_riddle_response() takes 2 positional arguments but 3 were given
+2025-08-20 12:53:35,945 pid/8 [main.py:632] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 12:53:44,291 pid/8 [main.py:581] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 12:53:44,292 pid/8 [main.py:588] Initializing knowledge base with core knowledge...
+2025-08-20 12:53:44,292 pid/8 [main.py:615] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 12:53:44,292 pid/8 [main.py:616] - Knowledge base: 32 documents
+2025-08-20 12:53:44,293 pid/8 [main.py:617] - Command system: ✅ Working
+2025-08-20 12:53:44,293 pid/8 [main.py:618] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 12:53:44,293 pid/8 [main.py:619] - Image generation: ✅ 2 services available
+2025-08-20 12:53:44,293 pid/8 [main.py:620] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 12:53:44,293 pid/8 [main.py:621] - Flight Status API: ✅ configured
+2025-08-20 12:53:44,293 pid/8 [main.py:622] - Media serving: ✅ /media endpoint active
+2025-08-20 12:53:44,293 pid/8 [main.py:623] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:11:40,980 pid/8 [main.py:632] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 13:13:32,833 pid/8 [main.py:581] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:13:32,834 pid/8 [main.py:588] Initializing knowledge base with core knowledge...
+2025-08-20 13:13:32,834 pid/8 [main.py:615] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:13:32,834 pid/8 [main.py:616] - Knowledge base: 32 documents
+2025-08-20 13:13:32,835 pid/8 [main.py:617] - Command system: ✅ Working
+2025-08-20 13:13:32,835 pid/8 [main.py:618] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:13:32,835 pid/8 [main.py:619] - Image generation: ✅ 2 services available
+2025-08-20 13:13:32,835 pid/8 [main.py:620] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:13:32,835 pid/8 [main.py:621] - Flight Status API: ✅ configured
+2025-08-20 13:13:32,835 pid/8 [main.py:622] - Media serving: ✅ /media endpoint active
+2025-08-20 13:13:32,835 pid/8 [main.py:623] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:14:22,139 pid/8 [main.py:632] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 13:14:30,624 pid/8 [main.py:581] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:14:30,624 pid/8 [main.py:588] Initializing knowledge base with core knowledge...
+2025-08-20 13:14:30,625 pid/8 [main.py:615] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:14:30,625 pid/8 [main.py:616] - Knowledge base: 32 documents
+2025-08-20 13:14:30,625 pid/8 [main.py:617] - Command system: ✅ Working
+2025-08-20 13:14:30,625 pid/8 [main.py:618] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:14:30,626 pid/8 [main.py:619] - Image generation: ✅ 2 services available
+2025-08-20 13:14:30,626 pid/8 [main.py:620] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:14:30,626 pid/8 [main.py:621] - Flight Status API: ✅ configured
+2025-08-20 13:14:30,626 pid/8 [main.py:622] - Media serving: ✅ /media endpoint active
+2025-08-20 13:14:30,626 pid/8 [main.py:623] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:14:57,964 pid/8 [main.py:117] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:14:57,966 pid/8 [main.py:118] Request: <starlette.requests.Request object at 0xffff7d014750>
+2025-08-20 13:14:57,969 pid/8 [main.py:124] Body: Hey
+2025-08-20 13:14:57,969 pid/8 [main.py:125] From: whatsapp:+918920451932
+2025-08-20 13:15:46,440 pid/8 [main.py:117] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:15:46,443 pid/8 [main.py:118] Request: <starlette.requests.Request object at 0xffff7d016910>
+2025-08-20 13:15:46,445 pid/8 [main.py:124] Body: Hey
+2025-08-20 13:15:46,446 pid/8 [main.py:125] From: whatsapp:+918920451932
+2025-08-20 13:21:38,234 pid/8 [main.py:632] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot...
+2025-08-20 13:21:48,089 pid/8 [main.py:552] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:21:48,091 pid/8 [main.py:559] Initializing knowledge base with core knowledge...
+2025-08-20 13:21:48,091 pid/8 [main.py:591] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:21:48,092 pid/8 [main.py:592] - Knowledge base: 32 documents
+2025-08-20 13:21:48,092 pid/8 [main.py:593] - Command system: ✅ Working
+2025-08-20 13:21:48,092 pid/8 [main.py:594] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:21:48,093 pid/8 [main.py:595] - Image generation: ✅ 2 services available
+2025-08-20 13:21:48,093 pid/8 [main.py:596] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:21:48,093 pid/8 [main.py:597] - Flight Status API: ✅ configured
+2025-08-20 13:21:48,093 pid/8 [main.py:598] - Media serving: ✅ /media endpoint active
+2025-08-20 13:21:48,093 pid/8 [main.py:599] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:22:06,461 pid/8 [main.py:180] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:22:06,462 pid/8 [main.py:181] Request: <starlette.requests.Request object at 0xffff80f84150>
+2025-08-20 13:22:06,463 pid/8 [main.py:187] Body: AA100
+2025-08-20 13:22:06,463 pid/8 [main.py:188] From: whatsapp: 918920451932
+2025-08-20 13:22:06,464 pid/8 [main.py:157] Processing flight request: AA100
+2025-08-20 13:22:11,960 pid/8 [main.py:200] Flight request processed successfully
+2025-08-20 13:22:11,962 pid/8 [main.py:138] Error in send_multimodal_message: 'TwilioWhatsAppService' object has no attribute 'send_whatsapp_message'
+2025-08-20 13:22:11,962 pid/8 [main.py:215] Failed to send flight response
+2025-08-20 13:26:17,169 pid/8 [main.py:609] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:26:17,175 pid/8 [main.py:614] Shutdown completed successfully
+2025-08-20 13:26:26,871 pid/8 [main.py:553] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:26:26,871 pid/8 [main.py:560] Initializing knowledge base with core knowledge...
+2025-08-20 13:26:26,872 pid/8 [main.py:592] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:26:26,872 pid/8 [main.py:593] - Knowledge base: 32 documents
+2025-08-20 13:26:26,873 pid/8 [main.py:594] - Command system: ✅ Working
+2025-08-20 13:26:26,873 pid/8 [main.py:595] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:26:26,873 pid/8 [main.py:596] - Image generation: ✅ 2 services available
+2025-08-20 13:26:26,873 pid/8 [main.py:597] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:26:26,873 pid/8 [main.py:598] - Flight Status API: ✅ configured
+2025-08-20 13:26:26,873 pid/8 [main.py:599] - Media serving: ✅ /media endpoint active
+2025-08-20 13:26:26,873 pid/8 [main.py:600] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:28:28,593 pid/8 [main.py:610] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:28:28,597 pid/8 [main.py:615] Shutdown completed successfully
+2025-08-20 13:28:36,423 pid/8 [main.py:562] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:28:36,424 pid/8 [main.py:569] Initializing knowledge base with core knowledge...
+2025-08-20 13:28:36,424 pid/8 [main.py:601] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:28:36,424 pid/8 [main.py:602] - Knowledge base: 32 documents
+2025-08-20 13:28:36,425 pid/8 [main.py:603] - Command system: ✅ Working
+2025-08-20 13:28:36,425 pid/8 [main.py:604] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:28:36,425 pid/8 [main.py:605] - Image generation: ✅ 2 services available
+2025-08-20 13:28:36,425 pid/8 [main.py:606] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:28:36,425 pid/8 [main.py:607] - Flight Status API: ✅ configured
+2025-08-20 13:28:36,425 pid/8 [main.py:608] - Media serving: ✅ /media endpoint active
+2025-08-20 13:28:36,425 pid/8 [main.py:609] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:28:48,479 pid/8 [main.py:190] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:28:48,481 pid/8 [main.py:191] Request: <starlette.requests.Request object at 0xffff99694550>
+2025-08-20 13:28:48,485 pid/8 [main.py:197] Body: Hey
+2025-08-20 13:28:48,486 pid/8 [main.py:198] From: whatsapp:+918920451932
+2025-08-20 13:29:03,117 pid/8 [main.py:190] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:29:03,119 pid/8 [main.py:191] Request: <starlette.requests.Request object at 0xffff99695050>
+2025-08-20 13:29:03,122 pid/8 [main.py:197] Body: Hi yo
+2025-08-20 13:29:03,122 pid/8 [main.py:198] From: whatsapp:+918920451932
+2025-08-20 13:30:47,309 pid/8 [main.py:619] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:30:47,313 pid/8 [main.py:624] Shutdown completed successfully
+2025-08-20 13:30:55,876 pid/8 [main.py:562] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:30:55,877 pid/8 [main.py:569] Initializing knowledge base with core knowledge...
+2025-08-20 13:30:55,877 pid/8 [main.py:601] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:30:55,877 pid/8 [main.py:602] - Knowledge base: 32 documents
+2025-08-20 13:30:55,877 pid/8 [main.py:603] - Command system: ✅ Working
+2025-08-20 13:30:55,878 pid/8 [main.py:604] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:30:55,878 pid/8 [main.py:605] - Image generation: ✅ 2 services available
+2025-08-20 13:30:55,878 pid/8 [main.py:606] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:30:55,878 pid/8 [main.py:607] - Flight Status API: ✅ configured
+2025-08-20 13:30:55,878 pid/8 [main.py:608] - Media serving: ✅ /media endpoint active
+2025-08-20 13:30:55,878 pid/8 [main.py:609] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:31:23,486 pid/8 [main.py:190] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:31:23,488 pid/8 [main.py:191] Request: <starlette.requests.Request object at 0xffff7be902d0>
+2025-08-20 13:31:23,495 pid/8 [main.py:197] Body: Hey
+2025-08-20 13:31:23,496 pid/8 [main.py:198] From: whatsapp:+918920451932
+2025-08-20 13:31:32,017 pid/8 [main.py:190] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:31:32,020 pid/8 [main.py:191] Request: <starlette.requests.Request object at 0xffff7be90c10>
+2025-08-20 13:31:32,022 pid/8 [main.py:197] Body: Hi yo
+2025-08-20 13:31:32,022 pid/8 [main.py:198] From: whatsapp:+918920451932
+2025-08-20 13:34:29,916 pid/8 [main.py:619] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:34:29,920 pid/8 [main.py:624] Shutdown completed successfully
+2025-08-20 13:34:38,199 pid/8 [main.py:587] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:34:38,199 pid/8 [main.py:594] Initializing knowledge base with core knowledge...
+2025-08-20 13:34:38,200 pid/8 [main.py:626] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:34:38,200 pid/8 [main.py:627] - Knowledge base: 32 documents
+2025-08-20 13:34:38,201 pid/8 [main.py:628] - Command system: ✅ Working
+2025-08-20 13:34:38,201 pid/8 [main.py:629] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:34:38,201 pid/8 [main.py:630] - Image generation: ✅ 2 services available
+2025-08-20 13:34:38,201 pid/8 [main.py:631] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:34:38,201 pid/8 [main.py:632] - Flight Status API: ✅ configured
+2025-08-20 13:34:38,201 pid/8 [main.py:633] - Media serving: ✅ /media endpoint active
+2025-08-20 13:34:38,202 pid/8 [main.py:634] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:34:40,456 pid/8 [main.py:190] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:34:40,460 pid/8 [main.py:191] Request: <starlette.requests.Request object at 0xffff95a93010>
+2025-08-20 13:34:40,466 pid/8 [main.py:197] Body: Hey
+2025-08-20 13:34:40,469 pid/8 [main.py:198] From: whatsapp:+918920451932
+2025-08-20 13:34:40,470 pid/8 [main.py:206] Session ID: 918920451932
+2025-08-20 13:34:40,473 pid/8 [main.py:209] Checking for flight requests...
+2025-08-20 13:34:40,473 pid/8 [main.py:235] Checking for commands...
+2025-08-20 13:34:40,474 pid/8 [main.py:260] Checking for game/riddle responses...
+2025-08-20 13:34:40,480 pid/8 [main.py:263] Game/riddle response processed
+2025-08-20 13:35:48,044 pid/8 [main.py:190] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:35:48,048 pid/8 [main.py:191] Request: <starlette.requests.Request object at 0xffff95a958d0>
+2025-08-20 13:35:48,050 pid/8 [main.py:197] Body: Hey
+2025-08-20 13:35:48,050 pid/8 [main.py:198] From: whatsapp:+918920451932
+2025-08-20 13:35:48,051 pid/8 [main.py:206] Session ID: 918920451932
+2025-08-20 13:35:48,052 pid/8 [main.py:209] Checking for flight requests...
+2025-08-20 13:35:48,053 pid/8 [main.py:235] Checking for commands...
+2025-08-20 13:35:48,054 pid/8 [main.py:260] Checking for game/riddle responses...
+2025-08-20 13:35:48,057 pid/8 [main.py:263] Game/riddle response processed
+2025-08-20 13:36:09,580 pid/8 [main.py:644] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:36:09,584 pid/8 [main.py:649] Shutdown completed successfully
+2025-08-20 13:36:19,573 pid/8 [main.py:587] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:36:19,573 pid/8 [main.py:594] Initializing knowledge base with core knowledge...
+2025-08-20 13:36:19,574 pid/8 [main.py:626] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:36:19,574 pid/8 [main.py:627] - Knowledge base: 32 documents
+2025-08-20 13:36:19,574 pid/8 [main.py:628] - Command system: ✅ Working
+2025-08-20 13:36:19,574 pid/8 [main.py:629] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:36:19,575 pid/8 [main.py:630] - Image generation: ✅ 2 services available
+2025-08-20 13:36:19,575 pid/8 [main.py:631] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:36:19,575 pid/8 [main.py:632] - Flight Status API: ✅ configured
+2025-08-20 13:36:19,575 pid/8 [main.py:633] - Media serving: ✅ /media endpoint active
+2025-08-20 13:36:19,575 pid/8 [main.py:634] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:36:26,834 pid/8 [main.py:190] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:36:26,836 pid/8 [main.py:191] Request: <starlette.requests.Request object at 0xffff97c98450>
+2025-08-20 13:36:26,838 pid/8 [main.py:197] Body: Hey
+2025-08-20 13:36:26,838 pid/8 [main.py:198] From: whatsapp:+918920451932
+2025-08-20 13:36:26,839 pid/8 [main.py:206] Session ID: 918920451932
+2025-08-20 13:36:26,839 pid/8 [main.py:209] Checking for flight requests...
+2025-08-20 13:36:26,840 pid/8 [main.py:235] Checking for commands...
+2025-08-20 13:36:26,840 pid/8 [main.py:260] Checking for game/riddle responses...
+2025-08-20 13:36:26,841 pid/8 [main.py:263] Game/riddle response processed
+2025-08-20 13:38:18,520 pid/8 [main.py:644] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:38:18,523 pid/8 [main.py:649] Shutdown completed successfully
+2025-08-20 13:38:26,328 pid/8 [main.py:593] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:38:26,328 pid/8 [main.py:600] Initializing knowledge base with core knowledge...
+2025-08-20 13:38:26,330 pid/8 [main.py:632] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:38:26,330 pid/8 [main.py:633] - Knowledge base: 32 documents
+2025-08-20 13:38:26,330 pid/8 [main.py:634] - Command system: ✅ Working
+2025-08-20 13:38:26,330 pid/8 [main.py:635] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:38:26,330 pid/8 [main.py:636] - Image generation: ✅ 2 services available
+2025-08-20 13:38:26,330 pid/8 [main.py:637] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:38:26,331 pid/8 [main.py:638] - Flight Status API: ✅ configured
+2025-08-20 13:38:26,331 pid/8 [main.py:639] - Media serving: ✅ /media endpoint active
+2025-08-20 13:38:26,331 pid/8 [main.py:640] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:38:36,090 pid/8 [main.py:190] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:38:36,092 pid/8 [main.py:191] Request: <starlette.requests.Request object at 0xffff629906d0>
+2025-08-20 13:38:36,097 pid/8 [main.py:197] Body: Hey
+2025-08-20 13:38:36,097 pid/8 [main.py:198] From: whatsapp:+918920451932
+2025-08-20 13:38:36,098 pid/8 [main.py:206] Session ID: 918920451932
+2025-08-20 13:38:36,098 pid/8 [main.py:209] Checking for flight requests...
+2025-08-20 13:38:36,101 pid/8 [main.py:235] Checking for commands...
+2025-08-20 13:38:36,102 pid/8 [main.py:260] Checking for game/riddle responses...
+2025-08-20 13:38:36,103 pid/8 [main.py:263] Skipping game/riddle handler for debugging
+2025-08-20 13:38:36,103 pid/8 [main.py:275] Checking for command suggestions...
+2025-08-20 13:38:36,104 pid/8 [main.py:297] Processing multimodal message: Hey
+2025-08-20 13:38:36,104 pid/8 [main.py:318] Error in multimodal processing: process_multimodal_message() takes 2 positional arguments but 3 were given
+2025-08-20 13:40:04,163 pid/8 [main.py:650] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:40:04,165 pid/8 [main.py:655] Shutdown completed successfully
+2025-08-20 13:40:16,096 pid/8 [main.py:620] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:40:16,097 pid/8 [main.py:627] Initializing knowledge base with core knowledge...
+2025-08-20 13:40:16,097 pid/8 [main.py:659] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:40:16,097 pid/8 [main.py:660] - Knowledge base: 32 documents
+2025-08-20 13:40:16,098 pid/8 [main.py:661] - Command system: ✅ Working
+2025-08-20 13:40:16,098 pid/8 [main.py:662] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:40:16,098 pid/8 [main.py:663] - Image generation: ✅ 2 services available
+2025-08-20 13:40:16,098 pid/8 [main.py:664] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:40:16,098 pid/8 [main.py:665] - Flight Status API: ✅ configured
+2025-08-20 13:40:16,099 pid/8 [main.py:666] - Media serving: ✅ /media endpoint active
+2025-08-20 13:40:16,099 pid/8 [main.py:667] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:40:23,214 pid/8 [main.py:190] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:40:23,216 pid/8 [main.py:191] Request: <starlette.requests.Request object at 0xffff7e88c590>
+2025-08-20 13:40:23,218 pid/8 [main.py:197] Body: Hey
+2025-08-20 13:40:23,218 pid/8 [main.py:198] From: whatsapp:+918920451932
+2025-08-20 13:40:23,218 pid/8 [main.py:206] Session ID: 918920451932
+2025-08-20 13:40:23,218 pid/8 [main.py:209] Checking for flight requests...
+2025-08-20 13:40:23,219 pid/8 [main.py:235] Checking for commands...
+2025-08-20 13:40:23,219 pid/8 [main.py:260] Checking for game/riddle responses...
+2025-08-20 13:40:23,219 pid/8 [main.py:263] Skipping game/riddle handler for debugging
+2025-08-20 13:40:23,219 pid/8 [main.py:275] Checking for command suggestions...
+2025-08-20 13:40:23,220 pid/8 [main.py:297] Processing multimodal message: Hey
+2025-08-20 13:40:26,179 pid/8 [main.py:312] Multimodal response generated: Hello again! 👋 How can I assist you with Visexa today? Are you looking for information on a specific...
+2025-08-20 13:40:26,180 pid/8 [main.py:132] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-20 13:40:26,180 pid/8 [main.py:317] Multimodal response sent successfully
+2025-08-20 13:41:28,942 pid/8 [main.py:677] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:41:28,945 pid/8 [main.py:682] Shutdown completed successfully
+2025-08-20 13:41:37,488 pid/8 [main.py:624] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:41:37,488 pid/8 [main.py:631] Initializing knowledge base with core knowledge...
+2025-08-20 13:41:37,488 pid/8 [main.py:663] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:41:37,489 pid/8 [main.py:664] - Knowledge base: 32 documents
+2025-08-20 13:41:37,489 pid/8 [main.py:665] - Command system: ✅ Working
+2025-08-20 13:41:37,489 pid/8 [main.py:666] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:41:37,489 pid/8 [main.py:667] - Image generation: ✅ 2 services available
+2025-08-20 13:41:37,489 pid/8 [main.py:668] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:41:37,489 pid/8 [main.py:669] - Flight Status API: ✅ configured
+2025-08-20 13:41:37,489 pid/8 [main.py:670] - Media serving: ✅ /media endpoint active
+2025-08-20 13:41:37,490 pid/8 [main.py:671] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:41:43,616 pid/8 [main.py:194] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:41:43,618 pid/8 [main.py:195] Request: <starlette.requests.Request object at 0xffff8ba9c5d0>
+2025-08-20 13:41:43,620 pid/8 [main.py:201] Body: Hey
+2025-08-20 13:41:43,620 pid/8 [main.py:202] From: whatsapp:+918920451932
+2025-08-20 13:41:43,620 pid/8 [main.py:210] Session ID: 918920451932
+2025-08-20 13:41:43,621 pid/8 [main.py:213] Checking for flight requests...
+2025-08-20 13:41:43,621 pid/8 [main.py:239] Checking for commands...
+2025-08-20 13:41:43,622 pid/8 [main.py:264] Checking for game/riddle responses...
+2025-08-20 13:41:43,622 pid/8 [main.py:267] Skipping game/riddle handler for debugging
+2025-08-20 13:41:43,622 pid/8 [main.py:279] Checking for command suggestions...
+2025-08-20 13:41:43,622 pid/8 [main.py:301] Processing multimodal message: Hey
+2025-08-20 13:41:45,619 pid/8 [main.py:316] Multimodal response generated: Hello! 👋 How can I help you with Visexa today? Do you have any specific questions or areas you're in...
+2025-08-20 13:41:45,620 pid/8 [main.py:136] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-20 13:41:45,620 pid/8 [main.py:321] Multimodal response sent successfully
+2025-08-20 13:43:29,615 pid/8 [main.py:194] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:43:29,617 pid/8 [main.py:195] Request: <starlette.requests.Request object at 0xffff8ba9d890>
+2025-08-20 13:43:29,620 pid/8 [main.py:201] Body: Hi yo
+2025-08-20 13:43:29,620 pid/8 [main.py:202] From: whatsapp:+918920451932
+2025-08-20 13:43:29,620 pid/8 [main.py:210] Session ID: 918920451932
+2025-08-20 13:43:29,620 pid/8 [main.py:213] Checking for flight requests...
+2025-08-20 13:43:29,620 pid/8 [main.py:239] Checking for commands...
+2025-08-20 13:43:29,621 pid/8 [main.py:264] Checking for game/riddle responses...
+2025-08-20 13:43:29,621 pid/8 [main.py:267] Skipping game/riddle handler for debugging
+2025-08-20 13:43:29,621 pid/8 [main.py:279] Checking for command suggestions...
+2025-08-20 13:43:29,621 pid/8 [main.py:301] Processing multimodal message: Hi yo
+2025-08-20 13:43:32,213 pid/8 [main.py:316] Multimodal response generated: Hey there! 👋 What can I assist you with regarding Visexa? Interested in any specific features or pla...
+2025-08-20 13:43:32,217 pid/8 [main.py:136] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-20 13:43:32,218 pid/8 [main.py:321] Multimodal response sent successfully
+2025-08-20 13:46:58,710 pid/8 [main.py:681] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:46:58,716 pid/8 [main.py:686] Shutdown completed successfully
+2025-08-20 13:47:08,486 pid/8 [main.py:710] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:47:08,492 pid/8 [main.py:717] Initializing knowledge base with core knowledge...
+2025-08-20 13:47:08,497 pid/8 [main.py:749] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:47:08,497 pid/8 [main.py:750] - Knowledge base: 32 documents
+2025-08-20 13:47:08,497 pid/8 [main.py:751] - Command system: ✅ Working
+2025-08-20 13:47:08,498 pid/8 [main.py:752] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:47:08,498 pid/8 [main.py:753] - Image generation: ✅ 2 services available
+2025-08-20 13:47:08,498 pid/8 [main.py:754] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:47:08,498 pid/8 [main.py:755] - Flight Status API: ✅ configured
+2025-08-20 13:47:08,498 pid/8 [main.py:756] - Media serving: ✅ /media endpoint active
+2025-08-20 13:47:08,498 pid/8 [main.py:757] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:47:21,152 pid/8 [main.py:280] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:47:21,158 pid/8 [main.py:281] Request: <starlette.requests.Request object at 0xffff78b90b50>
+2025-08-20 13:47:21,166 pid/8 [main.py:287] Body: Hey
+2025-08-20 13:47:21,166 pid/8 [main.py:288] From: whatsapp:+918920451932
+2025-08-20 13:47:21,166 pid/8 [main.py:296] Session ID: 918920451932
+2025-08-20 13:47:21,166 pid/8 [main.py:299] Checking for flight requests...
+2025-08-20 13:47:21,168 pid/8 [main.py:325] Checking for commands...
+2025-08-20 13:47:21,168 pid/8 [main.py:350] Checking for game/riddle responses...
+2025-08-20 13:47:21,168 pid/8 [main.py:353] Skipping game/riddle handler for debugging
+2025-08-20 13:47:21,168 pid/8 [main.py:365] Checking for command suggestions...
+2025-08-20 13:47:21,168 pid/8 [main.py:387] Processing multimodal message: Hey
+2025-08-20 13:47:23,400 pid/8 [main.py:402] Multimodal response generated: Hello! 👋 How can I help you with Visexa today? Are you looking for information about a specific feat...
+2025-08-20 13:47:23,401 pid/8 [main.py:136] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-20 13:47:23,401 pid/8 [main.py:407] Multimodal response sent successfully
+2025-08-20 13:48:49,111 pid/8 [main.py:767] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:48:49,130 pid/8 [main.py:772] Shutdown completed successfully
+2025-08-20 13:48:56,367 pid/8 [main.py:710] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-20 13:48:56,367 pid/8 [main.py:717] Initializing knowledge base with core knowledge...
+2025-08-20 13:48:56,368 pid/8 [main.py:749] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-20 13:48:56,368 pid/8 [main.py:750] - Knowledge base: 32 documents
+2025-08-20 13:48:56,368 pid/8 [main.py:751] - Command system: ✅ Working
+2025-08-20 13:48:56,368 pid/8 [main.py:752] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-20 13:48:56,368 pid/8 [main.py:753] - Image generation: ✅ 2 services available
+2025-08-20 13:48:56,368 pid/8 [main.py:754] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-20 13:48:56,368 pid/8 [main.py:755] - Flight Status API: ✅ configured
+2025-08-20 13:48:56,368 pid/8 [main.py:756] - Media serving: ✅ /media endpoint active
+2025-08-20 13:48:56,368 pid/8 [main.py:757] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-20 13:49:01,857 pid/8 [main.py:280] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-20 13:49:01,858 pid/8 [main.py:281] Request: <starlette.requests.Request object at 0xffff8c6985d0>
+2025-08-20 13:49:01,859 pid/8 [main.py:287] Body: Hey
+2025-08-20 13:49:01,859 pid/8 [main.py:288] From: whatsapp:+918920451932
+2025-08-20 13:49:01,860 pid/8 [main.py:296] Session ID: 918920451932
+2025-08-20 13:49:01,860 pid/8 [main.py:299] Checking for flight requests...
+2025-08-20 13:49:01,860 pid/8 [main.py:325] Checking for commands...
+2025-08-20 13:49:01,860 pid/8 [main.py:350] Checking for game/riddle responses...
+2025-08-20 13:49:01,861 pid/8 [main.py:353] Skipping game/riddle handler for debugging
+2025-08-20 13:49:01,861 pid/8 [main.py:365] Checking for command suggestions...
+2025-08-20 13:49:01,861 pid/8 [main.py:387] Processing multimodal message: Hey
+2025-08-20 13:49:04,338 pid/8 [main.py:402] Multimodal response generated: Hi there! 👋 How can I assist you with Visexa today? Do you have any specific queries or features you...
+2025-08-20 13:49:04,339 pid/8 [main.py:136] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-20 13:49:04,339 pid/8 [main.py:407] Multimodal response sent successfully
+2025-08-21 05:53:14,699 pid/8 [main.py:767] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-21 05:53:14,724 pid/8 [main.py:772] Shutdown completed successfully
+2025-08-21 05:53:29,688 pid/8 [main.py:710] Starting Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-21 05:53:29,688 pid/8 [main.py:717] Initializing knowledge base with core knowledge...
+2025-08-21 05:53:29,689 pid/8 [main.py:749] Enhanced Multimodal Vis AI Bot with Flight Status started successfully!
+2025-08-21 05:53:29,689 pid/8 [main.py:750] - Knowledge base: 32 documents
+2025-08-21 05:53:29,690 pid/8 [main.py:751] - Command system: ✅ Working
+2025-08-21 05:53:29,690 pid/8 [main.py:752] - Message handling: ✅ WhatsApp-optimized with chunking
+2025-08-21 05:53:29,690 pid/8 [main.py:753] - Image generation: ✅ 2 services available
+2025-08-21 05:53:29,690 pid/8 [main.py:754] - Available APIs: OpenAI DALL-E, Fallback Generator
+2025-08-21 05:53:29,690 pid/8 [main.py:755] - Flight Status API: ✅ configured
+2025-08-21 05:53:29,691 pid/8 [main.py:756] - Media serving: ✅ /media endpoint active
+2025-08-21 05:53:29,691 pid/8 [main.py:757] - Features: Commands, Games, Business Tools, Image Generation, Flight Status
+2025-08-21 05:54:04,021 pid/8 [main.py:280] Enhanced Multimodal Vis AI WhatsApp endpoint triggered...
+2025-08-21 05:54:04,023 pid/8 [main.py:281] Request: <starlette.requests.Request object at 0xffff8e38d050>
+2025-08-21 05:54:04,026 pid/8 [main.py:287] Body: Hey
+2025-08-21 05:54:04,026 pid/8 [main.py:288] From: whatsapp:+918920451932
+2025-08-21 05:54:04,027 pid/8 [main.py:296] Session ID: 918920451932
+2025-08-21 05:54:04,027 pid/8 [main.py:299] Checking for flight requests...
+2025-08-21 05:54:04,029 pid/8 [main.py:325] Checking for commands...
+2025-08-21 05:54:04,029 pid/8 [main.py:350] Checking for game/riddle responses...
+2025-08-21 05:54:04,030 pid/8 [main.py:353] Skipping game/riddle handler for debugging
+2025-08-21 05:54:04,030 pid/8 [main.py:365] Checking for command suggestions...
+2025-08-21 05:54:04,030 pid/8 [main.py:387] Processing multimodal message: Hey
+2025-08-21 05:54:06,580 pid/8 [main.py:402] Multimodal response generated: Hello again! 👋 How can I help you with Visexa today? Are you looking for information about our AI so...
+2025-08-21 05:54:06,581 pid/8 [main.py:136] Multimodal message sent successfully to whatsapp:+918920451932
+2025-08-21 05:54:06,581 pid/8 [main.py:407] Multimodal response sent successfully
+2025-08-21 06:23:19,852 pid/8 [main.py:767] Shutting down Enhanced Multimodal Vis AI WhatsApp Bot with Flight Status...
+2025-08-21 06:23:19,864 pid/8 [main.py:772] Shutdown completed successfully

@@ -8,7 +8,7 @@ from dataclasses import dataclass
 import asyncio
 
 from app.image_generation import generate_image, get_image_generator
-from app.vis_agent import process_whatsapp_message
+from app.vis_agent import process_whatsapp_message as process_vis_message
 from app.command_handler import process_command, is_command, CommandResult
 
 logger = logging.getLogger(__name__)
@@ -37,42 +37,49 @@ class MultimodalMessageHandler:
             r'draw\s+(?:me\s+)?(?:an?\s+)?(.+)',
             r'make\s+(?:me\s+)?(?:an?\s+)?(?:image|picture|photo)\s+(?:of\s+)?(.+)',
             r'show\s+(?:me\s+)?(?:an?\s+)?(?:image|picture|photo)\s+(?:of\s+)?(.+)',
-            r'(?:can\s+you\s+)?(?:please\s+)?(?:create|generate|make|draw)\s+(.+?)(?:\s+image|\s+picture|\s+photo)?',
-            r'/image\s+(.+)',  # Command format
+            r'(?:can\s+you\s+)?(?:please\s+)?(?:create|generate|make|draw)\s+(.+?)(?:\s+image|\s+picture|\s+photo)?$',
+            r'i\s+want\s+(?:an?\s+)?(?:image|picture|photo)\s+(?:of\s+)?(.+)',
+            r'(?:could\s+you\s+)?(?:please\s+)?paint\s+(.+)',
+            r'(?:visualize|illustrate)\s+(.+)',
         ]
         
-        # Compiled regex patterns
+        # Compile patterns for efficiency
         self.compiled_patterns = [re.compile(pattern, re.IGNORECASE) for pattern in self.image_triggers]
         
         # Style detection keywords
         self.style_keywords = {
-            'realistic': ['realistic', 'photorealistic', 'photo', 'real'],
-            'artistic': ['artistic', 'art', 'painting', 'painted', 'drawn'],
-            'cartoon': ['cartoon', 'animated', 'anime', 'comic'],
-            'professional': ['professional', 'business', 'corporate', 'formal'],
-            'vintage': ['vintage', 'retro', 'old', 'classic'],
-            'modern': ['modern', 'contemporary', 'sleek', 'minimalist']
+            "realistic": ["realistic", "photorealistic", "real", "photo", "photograph"],
+            "artistic": ["artistic", "art", "painting", "painted", "creative", "stylized"],
+            "cartoon": ["cartoon", "animated", "anime", "comic", "illustration"],
+            "abstract": ["abstract", "modern", "contemporary", "surreal"],
+            "vintage": ["vintage", "retro", "old", "classic", "antique"],
+            "minimalist": ["minimalist", "simple", "clean", "minimal"]
         }
     
     async def process_message(self, message: str, user_id: str) -> MultimodalResponse:
-        """Process a message that might contain multimodal requests"""
+        """Process a message and return multimodal response"""
         try:
+            logger.info(f"Processing multimodal message: {message}")
+            
             # Check if it's an image generation request
             image_prompt = self._extract_image_prompt(message)
             if image_prompt:
+                logger.info(f"Image generation request detected: {image_prompt}")
                 return await self._handle_image_generation(image_prompt, message, user_id)
             
-            # Check if it's a regular command
+            # Check if it's a command
             if is_command(message):
+                logger.info(f"Command detected: {message}")
                 command_result = await process_command(message, user_id)
                 return self._convert_command_result(command_result)
             
-            # Handle as regular conversation
-            response_text = await process_whatsapp_message(message, user_id)
+            # Regular text processing via vis_agent
+            logger.info("Processing as regular text message")
+            response_text = await process_vis_message(message, user_id)
             
-            # Check if the response suggests creating an image
-            if self._should_suggest_image_creation(message, response_text):
-                response_text += self._add_image_creation_suggestion(message)
+            # Add image generation suggestion occasionally
+            if self._should_suggest_image_generation(message):
+                response_text += self._get_image_generation_suggestion()
             
             return MultimodalResponse(
                 text=response_text,
@@ -80,9 +87,9 @@ class MultimodalMessageHandler:
             )
             
         except Exception as e:
-            logger.error(f"Error processing multimodal message: {e}")
+            logger.error(f"Error in multimodal processing: {e}")
             return MultimodalResponse(
-                text="I'm experiencing some technical difficulties. Please try again in a moment.",
+                text="I'm having trouble processing your message. Please try again in a moment.",
                 success=False,
                 error_message=str(e)
             )
@@ -161,90 +168,77 @@ class MultimodalMessageHandler:
             style = self._detect_style(original_message)
             size = self._detect_size(original_message)
             
-            # Generate processing message
-            processing_text = f"🎨 **Creating your image...**\n\n🖼️ **Prompt:** {prompt}\n🎭 **Style:** {style.title()}\n📐 **Size:** {size}\n\n⏳ This might take a moment..."
+            logger.info(f"Generating image with prompt: '{prompt}', style: {style}, size: {size}")
             
-            # Start image generation
-            logger.info(f"Generating image for user {user_id}: {prompt}")
-            
-            result = await generate_image(prompt, style, size)
-            
-            if not result.get("success"):
-                error_msg = result.get("error", "Unknown error occurred")
-                
-                return MultimodalResponse(
-                    text=f"🚫 **Image Generation Failed**\n\n❌ Error: {error_msg}\n\n💡 **Try:**\n• Simplifying your description\n• Being more specific\n• Checking your request doesn't violate content policies\n\n🔄 Example: `/image a sunset over mountains`",
-                    success=False,
-                    error_message=error_msg
-                )
-            
-            # Successful generation
-            service_used = result.get("service", "AI Service")
-            prompt_used = result.get("prompt_used", prompt)
-            local_path = result.get("local_path")
-            image_url = result.get("image_url")
-            
-            success_text = f"✅ **Image Created Successfully!**\n\n🎨 **Generated by:** {service_used}\n🖼️ **Prompt:** {prompt_used}\n🎭 **Style:** {style.title()}\n📐 **Dimensions:** {size}"
-            
-            # Add service-specific notes
-            if "Placeholder" in service_used:
-                success_text += f"\n\n⚠️ **Note:** {result.get('note', 'Placeholder image created')}"
-                success_text += "\n\n🔧 **To get AI-generated images:** Configure image generation API keys in your environment."
-            else:
-                success_text += f"\n\n🚀 **Want another?** Just ask me to create something else!"
-            
-            # Add image creation tips
-            success_text += f"\n\n💡 **Pro Tips:**\n• Be specific in descriptions\n• Try different styles: realistic, artistic, cartoon\n• Specify sizes: small, large, square, wide"
-            
-            return MultimodalResponse(
-                text=success_text,
-                media_url=image_url,
-                media_type="image",
-                local_path=local_path,
-                success=True,
-                metadata={
-                    "prompt": prompt,
-                    "style": style,
-                    "size": size,
-                    "service": service_used,
-                    "generation_time": result.get("generation_time")
-                }
+            # Generate the image
+            image_result = await generate_image(
+                prompt=prompt,
+                size=size,
+                style=style,
+                user_id=user_id
             )
             
+            if image_result.success:
+                response_text = f"🎨 Here's your generated image: '{prompt}'"
+                
+                # Add style info if specified
+                if style != "realistic":
+                    response_text += f" (Style: {style})"
+                
+                return MultimodalResponse(
+                    text=response_text,
+                    media_url=image_result.url,
+                    media_type="image",
+                    local_path=image_result.local_path,
+                    success=True,
+                    metadata={
+                        "prompt": prompt,
+                        "style": style,
+                        "size": size,
+                        "generation_time": image_result.generation_time
+                    }
+                )
+            else:
+                return MultimodalResponse(
+                    text=f"❌ Sorry, I couldn't generate the image: {image_result.error}",
+                    success=False,
+                    error_message=image_result.error
+                )
+                
         except Exception as e:
-            logger.error(f"Image generation error: {e}")
+            logger.error(f"Error in image generation: {e}")
             return MultimodalResponse(
-                text=f"🚫 **Image Generation Error**\n\n❌ Technical error: {str(e)}\n\n🔄 Please try again with a simpler request.\n\n💡 Example: `create an image of a cat`",
+                text="❌ Sorry, image generation is temporarily unavailable. Please try again later.",
                 success=False,
                 error_message=str(e)
             )
     
-    def _should_suggest_image_creation(self, message: str, response: str) -> bool:
-        """Determine if we should suggest image creation"""
-        # Suggest image creation for visual concepts
-        visual_keywords = [
-            'look like', 'appearance', 'visual', 'design', 'color', 'shape',
-            'picture', 'photo', 'image', 'drawing', 'sketch', 'illustration',
-            'show', 'see', 'visualize', 'imagine', 'envision'
-        ]
-        
-        message_lower = message.lower()
-        
-        # Don't suggest if they already asked for an image
-        if self._extract_image_prompt(message):
+    def _should_suggest_image_generation(self, message: str) -> bool:
+        """Determine if we should suggest image generation capabilities"""
+        # Don't suggest if message is very short
+        if len(message) < 10:
             return False
         
-        # Don't suggest for commands
-        if is_command(message):
+        # Don't suggest if it's already about images
+        if any(word in message.lower() for word in ['image', 'picture', 'photo', 'draw', 'create']):
             return False
         
-        # Suggest if they're asking about visual things
-        return any(keyword in message_lower for keyword in visual_keywords)
+        # Don't suggest if it's a question about facts/info
+        if any(word in message.lower() for word in ['what', 'how', 'when', 'where', 'why', 'who']):
+            return False
+        
+        # Suggest occasionally for descriptive messages
+        descriptive_words = ['beautiful', 'amazing', 'colorful', 'bright', 'dark', 'scenic', 'lovely']
+        if any(word in message.lower() for word in descriptive_words):
+            import random
+            return random.random() < 0.3  # 30% chance
+        
+        return False
     
-    def _add_image_creation_suggestion(self, message: str) -> str:
-        """Add image creation suggestion to response"""
+    def _get_image_generation_suggestion(self) -> str:
+        """Get a random image generation suggestion"""
         suggestions = [
-            "\n\n🎨 **Want to see it?** I can create an image for you! Just say 'create an image of [description]'",
+            "\n\n💡 **Tip:** I can create an image for you! Just say 'create an image of [description]'",
             "\n\n🖼️ **Visual learner?** Try asking me to generate an image: 'draw me [what you want to see]'",
             "\n\n🎭 **Need a visual?** I can create images! Example: 'make an image of [your idea]'"
         ]
@@ -259,7 +253,7 @@ class MultimodalMessageHandler:
             success=command_result.success,
             metadata={
                 "follow_up_actions": command_result.follow_up_actions,
-                "requires_confirmation": command_result.requires_confirmation
+                "requires_confirmation": getattr(command_result, 'requires_confirmation', False)
             }
         )
 
