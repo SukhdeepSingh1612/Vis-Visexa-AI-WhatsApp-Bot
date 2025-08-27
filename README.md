@@ -1,12 +1,17 @@
-# Visexa AI WhatsApp Bot v4.0 - Multimodal Edition
+# Visexa AI WhatsApp Bot v4.0 - Multimodal Edition with Vector Knowledge Base
 
-## 🎨 Revolutionary AI Image Generation + Smart Commands
+## 🎨 Revolutionary AI Features + Smart Vector-Powered Knowledge
 
-An intelligent WhatsApp business assistant that now supports **AI-powered image generation**, **30+ commands**, **mini-games**, **entertainment**, and **enhanced business tools** while maintaining its core mission of helping businesses adopt AI solutions.
+An intelligent WhatsApp business assistant that combines **AI-powered image generation**, **vector-based knowledge retrieval**, **flight status tracking**, **30+ commands**, **mini-games**, **entertainment**, and **enhanced business tools** while maintaining its core mission of helping businesses adopt AI solutions.
 
-### ✨ What's New in v4.0 - Multimodal Edition
+### ✨ What's New in v4.0 - Multimodal Edition with Vector Knowledge
 
+🧠 **Vector-Powered Knowledge Base** - Dynamic PDF-based knowledge with semantic search
+📚 **Smart Document Processing** - Automatic PDF ingestion and chunking
+🔍 **Semantic Search** - ChromaDB with OpenAI embeddings for accurate information retrieval
+📖 **Source Citations** - Automatic citations with file names and page references
 🎨 **AI Image Generation** - Create stunning images with OpenAI DALL-E, Stability AI, HuggingFace
+✈️ **Flight Status Tracking** - Real-time flight information via AviationStack API
 🖼️ **Smart Media Serving** - Automatic image delivery via WhatsApp
 🤖 **Multiple AI Services** - Fallback system ensures images are always generated
 🎯 **Natural Language** - "Create an image of..." or use `/image` commands
@@ -16,6 +21,83 @@ An intelligent WhatsApp business assistant that now supports **AI-powered image 
 🎮 **Interactive Games** - Number guessing, trivia, math challenges, and riddles
 🛠️ **Enhanced Business Tools** - Advanced ROI calculations and assessments
 📊 **Real-time Web Search** - Current information at your fingertips
+
+---
+
+## 🧠 Vector-Powered Knowledge Base
+
+### 📚 Dynamic Knowledge Management
+
+Unlike traditional hardcoded knowledge systems, this bot uses a **vector-powered knowledge base** that:
+
+- **Automatically processes PDFs** from the `knowledge_base/` folder
+- **Semantic search** using ChromaDB and OpenAI embeddings
+- **Dynamic updates** - just add/replace PDFs, no code changes needed
+- **Source citations** - responses include file names and page references
+- **Intelligent chunking** - optimal text segmentation for better retrieval
+
+### 🔧 How to Update Knowledge
+
+**Add/Update Knowledge:**
+1. Place PDF files in the `knowledge_base/` folder
+2. Restart the bot or trigger manual ingestion:
+   ```bash
+   curl -X POST http://localhost:3002/admin/ingest-knowledge-base
+   ```
+3. Bot automatically processes and indexes the content
+4. No code changes required!
+
+**Verify Knowledge Base:**
+```bash
+# Check status
+curl http://localhost:3002/admin/knowledge-base-info
+
+# Health check
+curl http://localhost:3002/admin/knowledge-base-health
+
+# Test search functionality
+curl http://localhost:3002/admin/test-knowledge-search
+```
+
+### 📖 Knowledge Citation Format
+
+When the bot uses information from PDFs, it automatically cites sources:
+- `[visexa-company-overview.pdf p. 1]` - Single page
+- `[pricing-guide.pdf pp. 3-5]` - Page range
+- Multiple sources combined with proper attribution
+
+---
+
+## ✈️ Flight Status Tracking
+
+### 🛫 Real-Time Flight Information
+
+The bot now includes **comprehensive flight status tracking** powered by AviationStack API:
+
+**Flight Status Examples:**
+- `AA100` - American Airlines flight 100
+- `DL1234 2024-08-20` - Delta flight with specific date
+- `BA101` - British Airways flight status
+
+**Route Search Examples:**
+- `JFK to LAX` - New York to Los Angeles
+- `DEL BOM` - Delhi to Mumbai flights
+- `LHR JFK 2024-08-20` - London to New York with date
+
+**Flight Features:**
+- ✅ Real-time flight status and delays
+- ✅ Departure/arrival times and gates
+- ✅ Aircraft information
+- ✅ Route and airline details
+- ✅ Free tier optimization (1,000 calls/month)
+
+**Setup Flight Status:**
+1. Get free API key from [aviationstack.com](https://aviationstack.com)
+2. Add to `.env` file:
+   ```env
+   AVIATIONSTACK_API_KEY=your_api_key_here
+   ```
+3. Restart the bot
 
 ---
 
@@ -47,7 +129,7 @@ The bot automatically detects and applies styles:
 - **Vintage/Retro** - For classic aesthetics
 - **Modern/Minimalist** - For contemporary designs
 
-### 📐 Image Sizes
+### 📏 Image Sizes
 
 Specify sizes in your request:
 - **Small** (512x512) - "create a small image of..."
@@ -67,6 +149,13 @@ Specify sizes in your request:
 
 ## 📱 Complete Command Reference
 
+### ✈️ Flight Status Commands
+- `AA100` - Check American Airlines flight 100
+- `DL1234 2024-08-20` - Delta flight with date
+- `JFK to LAX` - Route search New York to Los Angeles
+- `flight help` - Flight command help
+- `/flight BA101` - Command format for British Airways
+
 ### 🎨 Image Generation Commands
 - `/image [description]` - Generate any image from text
 - `/draw [sketch]` - Create artistic drawings and sketches
@@ -76,16 +165,16 @@ Specify sizes in your request:
 - `/create [vision]` - Another way to make images
 
 ### 📋 Basic Commands
-- `/help` - Show all available commands with image generation guide
-- `/start` - Enhanced welcome with image generation showcase
-- `/menu` - Main menu with image generation options
-- `/info` - Detailed information about Visexa + new features
+- `/help` - Show all available commands with updated features
+- `/start` - Enhanced welcome with all capabilities
+- `/menu` - Main menu with all options including flight status
+- `/info` - Detailed information about Visexa + vector knowledge
 
 ### 🎮 Entertainment Commands
 - `/play [game]` - Access mini-games (guess, trivia, math)
 - `/joke` - Get AI/business jokes with image suggestions
 - `/quote` - Inspirational quotes for entrepreneurs
-- `/fact` - Learn about AI, technology, and image generation
+- `/fact` - Learn about AI, technology, and flight facts
 - `/riddle` - Brain teasers and visual puzzles
 
 ### 💼 Business Commands
@@ -96,8 +185,8 @@ Specify sizes in your request:
 - `/stock [symbol]` - Get stock market data with charts
 - `/news` - Latest AI and technology news
 
-### 🏢 Visexa Services
-- `/pricing` - View all Visexa pricing plans with visual comparisons
+### 🏢 Visexa Services (Vector-Powered Responses)
+- `/pricing` - View all Visexa pricing plans (from PDF knowledge)
 - `/tools` - Available AI tools including image generation
 - `/demo` - Schedule personalized demonstration
 - `/contact` - Global office contacts and information
@@ -106,101 +195,65 @@ Specify sizes in your request:
 ### 🛠️ Utility Commands
 - `/weather [city]` - Get weather with visual forecasts
 - `/time` - Current time and office hours
-- `/reminder [text]` - Set reminders with image notifications
+- `/reminder [text]` - Set reminders with notifications
 - `/translate [text]` - Translation services
 - `/calculate [expression]` - Basic calculator with visual results
 
 ### ⚙️ Admin Commands
 - `/reset` - Reset conversation, games, and image history
-- `/status` - Show user statistics and media usage
-- `/history` - View recent conversation and image history
+- `/status` - Show user statistics and system status
+- `/history` - View recent conversation and interaction history
 
 ---
 
-## 🎯 Image Generation Examples
+## 🎯 Usage Examples
 
-### 🖼️ Business & Professional
+### 🧠 Vector Knowledge Base in Action
 ```
-User: create a professional business presentation background
-Bot: 🎨 Creating your image...
-     [Generates professional business background]
-     ✅ Image Created Successfully!
-     📸 Generated by: OpenAI DALL-E 3
-     🎭 Style: Professional
-     📏 Size: 1024x1024
-```
+User: What are Visexa's pricing plans?
+Bot: Based on our documentation, Visexa offers three pricing plans:
 
-### 🎨 Creative & Artistic
-```
-User: draw me an abstract painting with blues and purples
-Bot: 🖌️ Creating artistic image...
-     [Generates abstract artwork]
-     ✅ Image Created Successfully!
-     🎨 Generated by: Stability AI
-     🎭 Style: Artistic
-     💡 Want another? Just describe something else!
-```
+     💰 **STARTER PLAN - $89/month:**
+     • Up to 1,000 API calls monthly
+     • 2 AI models included
+     • Basic analytics dashboard
+     • Email support
+     [visexa-company-overview.pdf p. 1]
 
-### 📱 Social Media Content
-```
-User: make a square image for Instagram about AI innovation
-Bot: 📱 Creating social media image...
-     [Generates Instagram-ready content]
-     ✅ Image Created Successfully!
-     📐 Optimized for: Instagram (1024x1024)
-     🚀 Perfect for social media sharing!
-```
-
-### 🏢 Marketing Materials
-```
-User: generate a wide banner about digital transformation
-Bot: 🎯 Creating marketing banner...
-     [Generates wide format banner]
-     ✅ Image Created Successfully!
-     📏 Size: 1792x1024 (Perfect for banners)
-     💼 Ready for your marketing campaign!
-```
-
----
-
-## 🎮 Enhanced Mini-Games
-
-### 🔢 Number Guessing (`/play guess`)
-- Guess a number between 1-100 with visual hints
-- 7 attempts with hot/cold feedback
-- Achievement system for quick wins
-
-### 🧠 AI & Business Trivia (`/play trivia`)
-- Questions about AI, technology, and image generation
-- Visual multiple choice format
-- Educational content about Visexa's capabilities
-
-### 🧮 Math Challenges (`/play math`)
-- Quick arithmetic with visual problem display
-- Progressive difficulty levels
-- Perfect for mental exercise
-
-### 🧩 Brain Riddles (`/riddle`)
-- Classic riddles with optional image clues
-- Hint system for assistance
-- Visual answers when revealed
-
----
-
-## 💬 Usage Examples
-
-### Image Generation Conversation
-```
-User: Hi, can you create images?
-Bot: Hello! Yes, I can create stunning AI-generated images! 
-
-     🎨 Just describe what you want:
-     • "Create an image of a sunset over mountains"
-     • "Draw me a futuristic city"
-     • "Generate a logo for my business"
+     🚀 **PROFESSIONAL PLAN - $269/month (Most Popular):**
+     • Up to 10,000 API calls monthly
+     • 5 AI models included
+     • Advanced analytics and insights
+     [visexa-company-overview.pdf p. 2]
      
-     ✨ I use advanced AI including OpenAI DALL-E!
+     Want more details about any specific plan?
+```
 
+### ✈️ Flight Status Example
+```
+User: AA100
+Bot: ✈️ **Flight Status for AA100**
+     📅 Date: Today
+     📊 Found 1 flight(s)
+     ──────────────────────────────
+     
+     ✈️ **Flight AA100**
+     🟢 **Status: Active**
+     🏢 **Airline:** American Airlines
+     
+     📍 **From:** John F. Kennedy International Airport (JFK)
+        📌 New York, United States
+     📍 **To:** Los Angeles International Airport (LAX)
+        📌 Los Angeles, United States
+     
+     ⏰ **Schedule:**
+        🛫 Departure: 02:15 PM → 02:30 PM
+        🛬 Arrival: 05:45 PM
+        ⏱️ Duration: 6h 30m
+```
+
+### 🎨 Image Generation Example
+```
 User: create an image of a cute robot assistant
 Bot: 🎨 Creating your image...
      
@@ -214,67 +267,9 @@ Bot: 🎨 Creating your image...
      🚀 Want another? Just describe something else!
 ```
 
-### Command Discovery
-```
-User: /
-Bot: 🤖 Vis AI Command Center
-     
-     You typed "/" - here are all available commands:
-     
-     🆕 NEW: Image Generation Commands:
-     • /image - Generate any image from text
-     • /draw - Create artistic drawings
-     • /art - Make creative artwork
-     • /picture - Generate realistic photos
-     
-     ✨ Popular Commands:
-     • /help - See all commands
-     • /pricing - Visexa pricing plans
-     • /demo - Schedule demo
-     • /search - Web search
-     • /play - Mini-games
-```
-
-### Business + Visual Integration
-```
-User: I need help with a business presentation about AI
-Bot: I'd love to help with your AI presentation! As your assistant 
-     from ViseXA, I can help you both understand AI concepts and 
-     create visual content.
-     
-     🎨 I can generate:
-     • Professional presentation backgrounds
-     • AI concept illustrations
-     • Business process diagrams
-     • Infographic elements
-     
-     💼 Plus I can provide:
-     • Industry insights (/industry)
-     • ROI calculations (/roi)
-     • AI readiness assessments (/assess)
-     
-     What specific visuals or information do you need?
-
-User: create a professional slide background about AI transformation
-Bot: 🎨 Creating professional presentation background...
-     
-     ✅ Image Created Successfully!
-     
-     📊 Perfect for: Business presentations
-     🎯 Topic: AI Transformation
-     💼 Style: Professional, clean design
-     📏 Size: 1792x1024 (Presentation format)
-     
-     This background showcases AI transformation themes with 
-     professional styling perfect for corporate presentations.
-     
-     Need more slides or want to discuss ViseXA's AI transformation 
-     services? Just ask!
-```
-
 ---
 
-## 🏗️ Enhanced Architecture
+## 🗂️ Enhanced Architecture
 
 ```
 ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
@@ -282,15 +277,19 @@ Bot: 🎨 Creating professional presentation background...
 │   (Twilio)      │    │   Server         │    │   Handler       │
 └─────────────────┘    └──────────────────┘    └─────────────────┘
                               │                          │
-                              │                          │
                     ┌─────────────────┐    ┌─────────────────┐
                     │ Command Handler │────│  Game Engine    │
                     │  (30+ commands) │    │  (Mini-games)   │
                     └─────────────────┘    └─────────────────┘
                               │                          │
                     ┌─────────────────┐    ┌─────────────────┐
-                    │ Image Generator │────│ AI Services Hub │
-                    │ (Multi-service) │    │ (4 AI Providers)│
+                    │ Vector Knowledge│────│ PDF Ingestion   │
+                    │ Base (ChromaDB) │    │ Pipeline        │
+                    └─────────────────┘    └─────────────────┘
+                              │                          │
+                    ┌─────────────────┐    ┌─────────────────┐
+                    │ Image Generator │────│ Flight Status   │
+                    │ (Multi-service) │    │ (AviationStack) │
                     └─────────────────┘    └─────────────────┘
                               │                          │
                     ┌─────────────────┐    ┌─────────────────┐
@@ -299,13 +298,8 @@ Bot: 🎨 Creating professional presentation background...
                     └─────────────────┘    └─────────────────┘
                               │                          │
                     ┌─────────────────┐    ┌─────────────────┐
-                    │   Redis         │    │  Knowledge Base │
-                    │   (Sessions)    │    │  (Visexa Info)  │
-                    └─────────────────┘    └─────────────────┘
-                              │                          │
-                    ┌─────────────────┐    ┌─────────────────┐
-                    │  Business Tools │    │   Web Search    │
-                    │  (ROI, Industry)│    │   (Serper API)  │
+                    │   Redis         │    │  ChromaDB       │
+                    │   (Sessions)    │    │  (Vectors)      │
                     └─────────────────┘    └─────────────────┘
 ```
 
@@ -321,12 +315,28 @@ TWILIO_ACCOUNT_SID=your_twilio_account_sid
 TWILIO_AUTH_TOKEN=your_twilio_auth_token
 TWILIO_WHATSAPP_NUMBER=whatsapp:+14155552671
 
+# Flight Status API (Optional)
+AVIATIONSTACK_API_KEY=your_aviationstack_api_key
+
+# Vector Knowledge Base Configuration
+SIMILARITY_THRESHOLD=0.3
+EMBEDDING_MODEL=text-embedding-3-large
+MAX_CONTEXT_TOKENS=2000
+KNOWLEDGE_FOLDER=./knowledge_base
+CHUNK_SIZE=800
+CHUNK_OVERLAP=150
+
 # Optional Image Generation APIs (for redundancy)
 STABILITY_API_KEY=your_stability_api_key
 HUGGINGFACE_API_KEY=your_huggingface_api_key
 
 # Web Search & Business Tools
 SERPER_API_KEY=your_serper_api_key
+
+# Vector Store Configuration (ChromaDB)
+CHROMADB_HOST=chromadb
+CHROMADB_PORT=8000
+VECTOR_STORE_PATH=./chroma_data
 
 # Redis Configuration
 REDIS_HOST=redis
@@ -336,42 +346,58 @@ REDIS_PORT=6379
 BASE_URL=https://your-domain.com
 ```
 
-### 2. Docker Deployment
+### 2. Knowledge Base Setup
 ```bash
-# Build and start all services
+# Create knowledge base folder
+mkdir knowledge_base
+
+# Add your PDF files (example provided)
+cp your-company-docs.pdf knowledge_base/
+
+# The bot will automatically process PDFs on startup
+```
+
+### 3. Docker Deployment
+```bash
+# Build and start all services (includes ChromaDB for vectors)
 docker-compose up --build -d
 
-# Initialize knowledge base with image generation info
-curl -X POST http://localhost:3002/admin/init-knowledge-base
-
-# Test multimodal system
-curl http://localhost:3002/admin/test-multimodal
+# Verify vector knowledge base
+curl http://localhost:3002/admin/knowledge-base-health
 
 # Test image generation
 curl http://localhost:3002/admin/test-image-generation
+
+# Check flight status setup
+curl http://localhost:3002/admin/test-flight-status
 ```
 
-### 3. Verification
+### 4. Verification
 ```bash
-# Check system health with multimodal features
+# Check system health with all new features
 curl http://localhost:3002/admin/health-check
 
-# Test command suggestions
-curl http://localhost:3002/admin/test-command-suggestions
+# Test vector knowledge search
+curl http://localhost:3002/admin/test-knowledge-search
 
-# View media statistics
-curl http://localhost:3002/admin/media-stats
+# View knowledge base statistics
+curl http://localhost:3002/admin/vector-store-stats
 
-# Test image generation
-echo "Testing image generation..." 
-curl -X POST http://localhost:3002/ \
-  -H 'Content-Type: application/x-www-form-urlencoded' \
-  -d 'From=whatsapp:+1234567890&Body=create an image of a cat'
+# Test multimodal functionality
+curl http://localhost:3002/admin/test-multimodal
 ```
 
 ---
 
 ## 📊 Enhanced Admin Endpoints
+
+### 🧠 Vector Knowledge Base Management
+- `GET /admin/knowledge-base-info` - View indexed documents and statistics  
+- `POST /admin/ingest-knowledge-base` - Process PDFs from knowledge_base/ folder
+- `POST /admin/rebuild-knowledge-base` - Force rebuild entire knowledge base
+- `GET /admin/knowledge-base-health` - Health check for vector components
+- `POST /admin/test-knowledge-search` - Test search functionality
+- `GET /admin/vector-store-stats` - ChromaDB statistics and configuration
 
 ### 🖼️ Image Generation Management
 - `GET /admin/test-image-generation` - Test all image generation services
@@ -380,11 +406,17 @@ curl -X POST http://localhost:3002/ \
 - `GET /media/{filename}` - Serve generated media files
 - `GET /media/{filename}/info` - Get media file information
 
+### ✈️ Flight Status Management
+- `GET /admin/test-flight-status` - Test flight API connection
+- `GET /admin/flight-api-status` - Check AviationStack API health
+- `GET /admin/supported-airlines` - List supported airline codes
+- `GET /admin/supported-airports` - List supported airport codes
+
 ### 🤖 Multimodal Testing
 - `GET /admin/test-multimodal` - Test complete multimodal pipeline
 - `GET /admin/test-command-suggestions` - Test command discovery system
-- `GET /admin/active-games` - View active games and media requests
-- `POST /admin/reset-chat/{phone_number}` - Reset user session and media
+- `GET /admin/active-games` - View active games and interactions
+- `POST /admin/reset-chat/{phone_number}` - Reset user session
 
 ### 📈 System Health
 ```json
@@ -392,23 +424,29 @@ curl -X POST http://localhost:3002/ \
   "status": "healthy",
   "version": "4.0.0",
   "services": {
-    "redis": "✅ connected",
-    "knowledge_base": "✅ 32 documents",
-    "image_generation": "✅ ready",
-    "multimodal_handler": "✅ ready"
+    "twilio": "connected",
+    "vector_knowledge_base": "32 chunks indexed",
+    "chromadb": "healthy",
+    "image_generation": "ready",
+    "flight_status": "configured",
+    "vis_agent": "initialized with vector knowledge"
   },
-  "multimodal_features": {
-    "image_generation": "✅ DALL-E, Stability AI, HuggingFace, Fallback",
-    "media_serving": "✅ 47 files served",
-    "command_suggestions": "✅ Type '/' for instant suggestions",
-    "whatsapp_integration": "✅ Text + Image messages"
+  "knowledge_base": {
+    "type": "vector_powered",
+    "total_chunks": 32,
+    "source_files": ["visexa-company-overview.pdf"],
+    "embedding_model": "text-embedding-3-large",
+    "similarity_threshold": 0.3
   },
-  "image_generation_apis": {
-    "primary": "OpenAI DALL-E 3",
-    "secondary": "Stability AI", 
-    "tertiary": "HuggingFace",
-    "fallback": "✅ Placeholder generator"
-  }
+  "features": [
+    "Vector-Powered Knowledge Base",
+    "PDF Document Ingestion",
+    "Semantic Search with Citations",
+    "Flight Status Tracking",
+    "AI Image Generation",
+    "Multimodal Processing",
+    "30+ Interactive Commands"
+  ]
 }
 ```
 
@@ -417,254 +455,213 @@ curl -X POST http://localhost:3002/ \
 ## 🎯 Business Value Enhancement
 
 ### 📈 Increased Engagement
-- **10x longer conversations** through visual content creation
-- **Higher user retention** with multimedia interactions
-- **Enhanced lead qualification** through creative collaboration
-- **Viral potential** with shareable AI-generated content
+- **Dynamic Knowledge Updates** - Add new PDFs without code changes
+- **Accurate Information Retrieval** - Semantic search finds relevant content
+- **Source Citations** - Users can verify information sources
+- **Flight Status Integration** - Travel assistance increases utility
+- **Visual Content Creation** - 10x longer conversations through multimedia
 
 ### 💰 Sales Benefits
-- **Visual portfolio creation** for prospect presentations
-- **Real-time mockup generation** during sales conversations
-- **Custom visual content** demonstrating AI capabilities
-- **Interactive product demonstrations** with generated examples
+- **Up-to-date Product Information** - Knowledge base reflects current offerings
+- **Instant Expert Responses** - Vector search provides accurate, cited answers
+- **Multi-modal Demonstrations** - Images, flight status, and comprehensive assistance
+- **Professional Credibility** - Proper source citations build trust
 
 ### 🏆 Competitive Advantages
-- **First WhatsApp bot** with full AI image generation
-- **Multi-provider redundancy** ensures 99.9% uptime
-- **Professional quality** outputs suitable for business use
-- **Cost-effective** alternative to hiring graphic designers
-- **Instant delivery** via WhatsApp's media messaging
+- **First WhatsApp bot** with vector-powered knowledge base
+- **PDF-driven knowledge management** - no technical skills required
+- **Multi-service reliability** - flight status, images, and knowledge all integrated
+- **Professional AI assistant** suitable for enterprise use
 
 ---
 
 ## 🔧 Development Guide
 
-### Adding New Image Styles
+### Adding New Knowledge
 
-1. **Define Style Enhancement**
-```python
-def _enhance_prompt_for_style(self, prompt: str, style: str) -> str:
-    style_modifiers = {
-        "cyberpunk": ", neon lights, futuristic, cyberpunk aesthetic",
-        "watercolor": ", watercolor painting, soft colors, artistic",
-        "sketch": ", pencil sketch, black and white, hand-drawn"
-    }
-    return prompt + style_modifiers.get(style, "")
+1. **Add PDF Files:**
+```bash
+# Simply add PDFs to the knowledge base folder
+cp new-product-guide.pdf knowledge_base/
 ```
 
-2. **Update Style Detection**
-```python
-def _detect_style(self, message: str) -> str:
-    style_keywords = {
-        'cyberpunk': ['cyberpunk', 'neon', 'futuristic', 'sci-fi'],
-        'watercolor': ['watercolor', 'soft', 'painted'],
-        'sketch': ['sketch', 'drawn', 'pencil']
-    }
-    # Detection logic here
+2. **Trigger Re-ingestion:**
+```bash
+# Manual trigger (optional - auto-triggered on startup)
+curl -X POST http://localhost:3002/admin/ingest-knowledge-base
 ```
 
-### Adding New Image Commands
+3. **Verify Integration:**
+```bash
+# Check if new content is indexed
+curl http://localhost:3002/admin/knowledge-base-info
 
-1. **Create Command Function**
-```python
-async def cmd_logo(self, args: List[str], user_id: str) -> EnhancedCommandResult:
-    """Generate business logos"""
-    if not args:
-        return EnhancedCommandResult(
-            message="Usage: /logo [company name] [style]",
-            success=False
-        )
-    
-    company = args[0]
-    style = args[1] if len(args) > 1 else "professional"
-    prompt = f"business logo for {company}, {style} style, clean design"
-    
-    return await self._generate_image_with_description(prompt, user_id, "professional")
+# Test search with new content
+curl -X POST http://localhost:3002/admin/test-knowledge-search
 ```
 
-2. **Register New Command**
+### Configuring Vector Search
+
+Update similarity threshold and other parameters in `.env`:
+```env
+SIMILARITY_THRESHOLD=0.3          # Lower = more results, higher = more precise
+MAX_CONTEXT_TOKENS=2000           # Token budget for retrieved context
+CHUNK_SIZE=800                    # Size of text chunks
+CHUNK_OVERLAP=150                 # Overlap between chunks
+```
+
+### Adding Flight Airlines/Airports
+
+Edit `app/flight_command_handler.py` to add new airline codes:
 ```python
-self.commands['/logo'] = self.cmd_logo
+self.airline_codes = {
+    'AI': 'Air India',           # Add new airlines
+    'QR': 'Qatar Airways',
+    # ... existing airlines
+}
 ```
 
 ---
 
 ## 🌟 Real-World Use Cases
 
-### 🏢 Business Presentations
+### 📚 Knowledge Base Scenarios
 ```
-Executive: I need visuals for tomorrow's board meeting
-Bot: I can create professional presentation materials! What topics?
-Executive: AI transformation ROI and future predictions
-Bot: [Generates charts, infographics, and professional backgrounds]
-     [Provides ROI calculations and industry insights]
-```
-
-### 📱 Social Media Marketing
-```
-Marketer: Create Instagram content about our AI services
-Bot: [Generates square format images optimized for Instagram]
-     [Includes company branding and engaging visuals]
-     [Provides hashtag suggestions and posting strategies]
-```
-
-### 🎓 Training Materials
-```
-Trainer: I need visual aids explaining machine learning concepts
-Bot: [Generates educational diagrams and infographics]
-     [Creates step-by-step visual explanations]
-     [Provides interactive elements for engagement]
+Executive: What's included in the Professional plan?
+Bot: Based on our latest pricing documentation:
+     
+     🚀 **PROFESSIONAL PLAN - $269/month (Most Popular):**
+     • Up to 10,000 API calls monthly
+     • 5 AI models included
+     • Advanced analytics and insights
+     • Priority support access
+     • Custom model training capabilities
+     [visexa-company-overview.pdf p. 2]
+     
+     This plan is ideal for growing companies. Would you like 
+     to know about our Enterprise options?
 ```
 
-### 🛍️ Product Mockups
+### ✈️ Travel Assistance
 ```
-Designer: Show me how our app would look in different contexts
-Bot: [Generates realistic mockups of phones and tablets]
-     [Creates lifestyle images with the app in use]
-     [Provides multiple style variations]
+Business Traveler: I'm flying DL1234 tomorrow
+Bot: ✈️ **Flight DL1234 Status**
+     🟢 **Status: Scheduled** 
+     🏢 **Airline:** Delta Air Lines
+     
+     📍 **Route:** JFK → LAX
+     ⏰ **Departure:** 08:30 AM (Terminal 4, Gate A12)
+     ⏰ **Arrival:** 11:45 AM PST
+     ⏱️ **Duration:** 6h 15m
+     
+     Have a great flight! ✈️
+```
+
+### 🎨 Creative Business Content
+```
+Marketing Team: Create a professional image for our AI presentation
+Bot: 🎨 Here's your professional presentation image!
+     
+     📊 Perfect for business presentations
+     🎯 Topic: AI in Business
+     💼 Style: Professional, clean design
+     📏 Size: 1792x1024 (Presentation format)
+     
+     Need more slides or want to discuss Visexa's 
+     AI transformation services? Just ask!
 ```
 
 ---
 
 ## 📈 Analytics & Insights
 
-### 🖼️ Image Generation Metrics
+### 🧠 Vector Knowledge Metrics
+- **Search accuracy** - relevance scores and user satisfaction
+- **Document coverage** - which PDFs are most referenced
+- **Update frequency** - knowledge base refresh patterns
+- **Citation tracking** - most referenced sources
+
+### ✈️ Flight Status Usage
+- **Popular routes** and airlines queried
+- **Peak usage times** for travel assistance
+- **API efficiency** and response times
+
+### 🎨 Image Generation Stats
 - **Generation success rate** by AI service
-- **Popular image styles** and categories
-- **Average generation time** per service
-- **User satisfaction** based on follow-up requests
-- **Business impact** of visual content on conversions
-
-### 📊 Enhanced User Engagement
-```bash
-# View image generation statistics
-curl http://localhost:3002/admin/image-stats
-
-# Monitor multimodal engagement
-curl http://localhost:3002/admin/multimodal-analytics
-
-# Track visual content impact
-curl http://localhost:3002/admin/visual-conversion-metrics
-```
-
-### 🎯 Business Intelligence
-- **Visual content preference** patterns
-- **Industry-specific image** requests
-- **Style popularity** across user segments
-- **Conversion rates** from visual to text interactions
-- **AI service performance** and reliability metrics
-
----
-
-## 🎨 Image Generation Deep Dive
-
-### 🤖 AI Service Priority System
-1. **OpenAI DALL-E 3** - Highest quality, best text understanding
-2. **Stability AI** - Fast generation, good artistic styles
-3. **HuggingFace** - Open-source models, specialized styles
-4. **Fallback Generator** - Always available placeholder system
-
-### 🎭 Smart Prompt Enhancement
-The bot automatically improves your descriptions:
-- **Input:** "cat"
-- **Enhanced:** "cat, high quality, detailed, photorealistic"
-- **Style-specific:** "cat, artistic, painted, creative, beautiful"
-
-### 📐 Dynamic Size Selection
-- **Landscape requests** → 1792x1024
-- **Portrait mentions** → 1024x1792
-- **Social media** → 1024x1024
-- **Banners/headers** → 1792x1024
-- **Default** → 1024x1024
-
-### 🔄 Automatic Retry System
-If one service fails, automatically tries the next:
-```
-DALL-E fails → Try Stability AI → Try HuggingFace → Use Fallback
-```
+- **Popular styles** and image categories
+- **User engagement** with visual content
 
 ---
 
 ## 🛡️ Security & Privacy Enhanced
 
-### 🖼️ Media Security
-- **Generated images** are automatically cleaned up after 7 days
-- **No persistent storage** of user prompts
-- **Secure file serving** with path validation
-- **Rate limiting** to prevent abuse
+### 🧠 Knowledge Base Security
+- **Local vector storage** - sensitive data stays on your servers
+- **PDF validation** - only approved documents are processed
+- **Access controls** - admin endpoints for knowledge management
+- **Audit logging** - track knowledge base updates and usage
 
-### 🔒 API Security
-- **Multiple API keys** for redundancy
-- **Service isolation** prevents single points of failure
-- **Error handling** doesn't expose internal details
-- **Audit logging** for all image generation requests
-
-### 📱 WhatsApp Media Compliance
-- **File size optimization** for WhatsApp limits
-- **Format validation** ensures compatibility
-- **Automatic compression** when needed
-- **Secure delivery** via HTTPS endpoints
+### ✈️ Flight Data Privacy
+- **No personal data storage** - flight queries are processed in real-time
+- **API rate limiting** - prevents abuse of flight status services
+- **Secure API handling** - flight keys managed through environment variables
 
 ---
 
 ## 🚨 Troubleshooting Enhanced
 
-### 🖼️ Image Generation Issues
+### 🧠 Vector Knowledge Base Issues
+
+#### Knowledge Not Found
+```bash
+# Check if PDFs are being processed
+curl http://localhost:3002/admin/knowledge-base-info
+
+# Verify ChromaDB is running
+docker-compose logs chromadb
+
+# Check similarity threshold
+curl http://localhost:3002/admin/vector-store-stats
+```
+
+#### PDFs Not Processing
+```bash
+# Trigger manual ingestion
+curl -X POST http://localhost:3002/admin/rebuild-knowledge-base
+
+# Check ingestion logs
+docker-compose logs chatbot | grep "ingestion"
+
+# Verify PDF files are readable
+ls -la knowledge_base/
+```
+
+### ✈️ Flight Status Issues
+
+#### Flight Not Found
+```bash
+# Test API connection
+curl http://localhost:3002/admin/test-flight-status
+
+# Check API key configuration
+echo "AVIATIONSTACK_API_KEY: ${AVIATIONSTACK_API_KEY:0:10}..."
+
+# Try different flight format
+# Instead of "AA 100", use "AA100"
+```
+
+### 🎨 Image Generation Problems
 
 #### Images Not Generating
 ```bash
-# Test image generation system
+# Test image services
 curl http://localhost:3002/admin/test-image-generation
 
 # Check API keys
 echo "OpenAI: ${OPENAI_API_KEY:0:10}..."
-echo "Stability: ${STABILITY_API_KEY:0:10}..."
 
-# View generation logs
+# Monitor generation logs
 docker-compose logs chatbot | grep "image"
-```
-
-#### Media Not Displaying in WhatsApp
-```bash
-# Check media serving
-curl http://localhost:3002/media/test.png
-
-# Verify BASE_URL configuration
-echo "BASE_URL: $BASE_URL"
-
-# Check Twilio media delivery
-curl http://localhost:3002/admin/media-stats
-```
-
-#### Performance Issues
-```bash
-# Monitor image generation times
-curl http://localhost:3002/admin/performance-metrics
-
-# Clean up old media files
-curl -X POST http://localhost:3002/admin/cleanup-media
-
-# Check Redis memory usage
-docker-compose exec redis redis-cli info memory
-```
-
-### 🔧 Quick Fixes
-
-**503 Service Unavailable:** Restart image generation services
-```bash
-docker-compose restart chatbot
-```
-
-**Images generate but don't send:** Check BASE_URL and Twilio webhook
-```bash
-# Test webhook with image
-curl -X POST http://localhost:3002/whatsapp-endpoint \
-  -d "From=whatsapp:+1234567890&Body=/image test"
-```
-
-**Slow image generation:** Check AI service status
-```bash
-curl http://localhost:3002/admin/ai-service-status
 ```
 
 ---
@@ -672,14 +669,29 @@ curl http://localhost:3002/admin/ai-service-status
 ## 📋 Enhanced Deployment Checklist
 
 ### Pre-Deployment
-- [ ] OpenAI API key configured for DALL-E access
-- [ ] Stability AI API key (optional but recommended)
-- [ ] HuggingFace API key (optional for model diversity)
+- [ ] OpenAI API key configured for embeddings and image generation
+- [ ] ChromaDB service running for vector storage
+- [ ] Knowledge base folder created with PDF files
+- [ ] Flight status API key configured (optional)
+- [ ] Stability AI/HuggingFace keys (optional for image redundancy)
 - [ ] BASE_URL set to your public domain
-- [ ] Media storage directory writable
-- [ ] Twilio WhatsApp Business account configured
+- [ ] All required environment variables configured
 
-### Image Generation Setup
+### Vector Knowledge Setup
+- [ ] Test PDF ingestion (`/admin/ingest-knowledge-base`)
+- [ ] Verify vector search (`/admin/test-knowledge-search`)
+- [ ] Check ChromaDB health (`/admin/vector-store-stats`)
+- [ ] Confirm source citations in responses
+- [ ] Validate similarity threshold settings
+
+### Flight Status Setup
+- [ ] AviationStack API key added to environment
+- [ ] Test flight status API (`/admin/test-flight-status`)
+- [ ] Verify popular airline/airport codes
+- [ ] Check rate limiting configuration
+- [ ] Test flight command formats
+
+### Image Generation Setup  
 - [ ] Test image generation (`/admin/test-image-generation`)
 - [ ] Verify media serving (`/media/test.png`)
 - [ ] Check multimodal pipeline (`/admin/test-multimodal`)
@@ -688,41 +700,66 @@ curl http://localhost:3002/admin/ai-service-status
 
 ### Production Readiness
 - [ ] SSL certificate for secure media serving
-- [ ] CDN configuration for media files (optional)
-- [ ] Image generation rate limiting
-- [ ] Media file backup strategy
-- [ ] Monitoring for AI service uptime
-- [ ] Error alerting for generation failures
+- [ ] Vector database backup strategy
+- [ ] Knowledge base update procedures documented
+- [ ] Monitoring for all AI service uptime
+- [ ] Error alerting for knowledge base, flights, and images
+- [ ] Rate limiting for API usage
 
 ---
 
-## 🔄 Migration from v3.x
+## 📄 Migration from v3.x
 
 ### New Dependencies
 ```bash
-# Install additional requirements
-pip install pillow>=10.0.0
-pip install aiofiles>=23.0.0
+# Vector store and PDF processing
+pip install chromadb>=0.4.15
+pip install pypdf>=3.17.0
 
-# Add image generation modules
-cp app/image_generation.py .
-cp app/multimodal_handler.py .
-cp app/twilio_service.py .
+# Flight status
+pip install pytz>=2023.3
+
+# Image generation enhancements  
+pip install aiofiles>=23.0.0
+pip install pillow>=10.0.0
 ```
 
 ### Configuration Updates
 ```env
 # Add to your .env file
+
+# Vector Knowledge Base
+SIMILARITY_THRESHOLD=0.3
+EMBEDDING_MODEL=text-embedding-3-large
+KNOWLEDGE_FOLDER=./knowledge_base
+CHROMADB_HOST=chromadb
+CHROMADB_PORT=8000
+
+# Flight Status (Optional)
+AVIATIONSTACK_API_KEY=your_aviationstack_key
+
+# Enhanced Image Generation
 BASE_URL=https://your-domain.com
-OPENAI_API_KEY=sk-your-key-here
-STABILITY_API_KEY=your-stability-key  # Optional
-HUGGINGFACE_API_KEY=your-hf-key      # Optional
+STABILITY_API_KEY=your_stability_key      # Optional
+HUGGINGFACE_API_KEY=your_hf_key          # Optional
 ```
 
-### Database Updates
+### Knowledge Base Migration
 ```bash
-# No database schema changes required
-# Redis will automatically handle new data structures
+# 1. Create knowledge base folder
+mkdir knowledge_base
+
+# 2. Add your company PDFs
+cp your-docs/*.pdf knowledge_base/
+
+# 3. Remove old hardcoded knowledge (automatic)
+# The new system automatically replaces hardcoded knowledge
+
+# 4. Start with Docker (includes ChromaDB)
+docker-compose up --build -d
+
+# 5. Verify migration
+curl http://localhost:3002/admin/knowledge-base-info
 ```
 
 ---
@@ -733,25 +770,28 @@ HUGGINGFACE_API_KEY=your-hf-key      # Optional
 - 🎵 **Audio generation** for voice messages and music
 - 🎬 **Video creation** from text descriptions
 - 📄 **Document generation** with visual elements
-- 🌍 **Multi-language** image prompts and responses
+- 🌐 **Multi-language** support for knowledge base and responses
+- 🔄 **Knowledge base versioning** and rollback capabilities
 
 ### v4.2 Advanced Features
 - 🎨 **Custom style training** for brand-specific imagery
-- 🔄 **Image editing** commands (modify, enhance, combine)
-- 📊 **Data visualization** from business metrics
-- 🎯 **A/B testing** for image effectiveness
+- 📝 **PDF editing** and annotation capabilities
+- 📊 **Advanced analytics** dashboard for knowledge usage
+- 🎯 **A/B testing** for response effectiveness
+- 🔗 **Integration APIs** for external knowledge sources
 
 ### Long-term Vision
-- 🏢 **Enterprise image libraries** with brand compliance
+- 🏢 **Enterprise knowledge libraries** with multi-tenant support
 - 🤖 **AI design assistants** for complete creative workflows
-- 📱 **Mobile app** with advanced image editing features
+- 📱 **Mobile app** with advanced knowledge management
 - 🌐 **Platform expansion** to other messaging services
+- 🧠 **Advanced AI reasoning** with knowledge graph integration
 
 ---
 
 ## 🤝 Contributing
 
-### Development Setup for Multimodal
+### Development Setup for Vector Knowledge
 ```bash
 # Clone and setup
 git clone <repository-url>
@@ -759,40 +799,43 @@ cd visexa-whatsapp-bot
 python -m venv venv
 source venv/bin/activate
 
-# Install with image generation support
+# Install with all new features
 pip install -r requirements.txt
 
-# Setup environment
+# Setup environment with vector database
 cp .env.example .env
-# Add your OpenAI API key for image generation
+# Add your API keys including OpenAI for embeddings
 
-# Create media directories
+# Create required directories
+mkdir knowledge_base
 mkdir generated_images
-mkdir media
+mkdir chroma_data
 
-# Run with image generation enabled
+# Add sample knowledge
+cp docs/sample.pdf knowledge_base/
+
+# Run with vector database
+docker-compose up -d chromadb redis
 uvicorn app.main:app --reload --host 0.0.0.0 --port 3002
 ```
 
-### Testing Image Features
+### Testing All Features
 ```bash
+# Test vector knowledge base
+curl -X POST http://localhost:3002/ \
+  -d "From=whatsapp:+1234567890&Body=What are Visexa's pricing plans?"
+
+# Test flight status
+curl -X POST http://localhost:3002/ \
+  -d "From=whatsapp:+1234567890&Body=AA100"
+
 # Test image generation
 curl -X POST http://localhost:3002/ \
   -d "From=whatsapp:+1234567890&Body=create an image of a sunset"
 
 # Test multimodal pipeline
 curl http://localhost:3002/admin/test-multimodal
-
-# Test media serving
-curl http://localhost:3002/admin/media-stats
 ```
-
-### Adding New AI Services
-1. **Implement service in `image_generation.py`**
-2. **Add to service priority list**
-3. **Update health check endpoint**
-4. **Add environment variable documentation**
-5. **Test with fallback system**
 
 ---
 
@@ -800,75 +843,5 @@ curl http://localhost:3002/admin/media-stats
 
 ### Technical Support
 - 📧 **Email**: tech-support@visexa.com
-- 💬 **WhatsApp**: Send "SUPPORT IMAGE" to the bot for image-specific help
-- 🌐 **Documentation**: [docs.visexa.com/multimodal](https://docs.visexa.com/multimodal)
-- 🐛 **Bug Reports**: [github.com/visexa/issues](https://github.com/visexa/issues)
-
-### Image Generation Help
-- 🎨 **Creative Support**: Send "IMAGE HELP" to the bot
-- 📖 **Style Guide**: Type `/help image` for detailed instructions
-- 🎓 **Tutorials**: [learn.visexa.com/image-ai](https://learn.visexa.com/image-ai)
-
-### Business Inquiries
-- 📧 **Sales**: sales@visexa.com
-- 📞 **Phone**: +1-800-VISEXA-AI
-- 🎨 **Creative Services**: Type `/demo` for visual AI consultation
-- 🌐 **Website**: [www.visexa.com/multimodal](https://www.visexa.com/multimodal)
-
----
-
-## 📜 License & Credits
-
-### License
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
-
-### Credits & Attribution
-- **Founder**: Sukhdeep Singh (Former ML researcher, University of British Columbia)
-- **Multimodal Development**: Visexa AI Advanced Research Team
-- **Image Generation**: Powered by OpenAI DALL-E, Stability AI, HuggingFace
-- **Contributors**: [See CONTRIBUTORS.md](CONTRIBUTORS.md)
-
-### Third-Party AI Services
-- **OpenAI DALL-E 3**: Premium image generation capabilities
-- **Stability AI**: Fast and reliable image creation
-- **HuggingFace**: Open-source AI model ecosystem
-- **Twilio**: WhatsApp Business API with media support
-- **Redis**: Session and media metadata management
-
-### Special Recognition
-- **OpenAI Team**: For revolutionary DALL-E technology
-- **Stability AI Team**: For democratizing AI image generation
-- **HuggingFace Community**: For open-source AI advancement
-- **Twilio Developers**: For robust WhatsApp media APIs
-
----
-
-## 🎉 Conclusion
-
-The Visexa AI WhatsApp Bot v4.0 Multimodal Edition represents a quantum leap in conversational AI for business transformation. By seamlessly integrating:
-
-- ✅ **Revolutionary AI image generation** with multiple service providers
-- ✅ **Professional business tools** for AI transformation
-- ✅ **Interactive entertainment** for sustained user engagement
-- ✅ **Comprehensive command system** for enhanced usability
-- ✅ **Multimodal conversations** that blend text, images, and business intelligence
-
-We've created a platform that doesn't just inform and assist, but visually demonstrates the transformative power of AI in real-time.
-
-**Ready to see AI transformation in action?** 
-
-🎨 **Type "create an image of the future of AI" to begin your visual journey with Visexa!**
-
----
-
-*Transform Your Business with AI - Visually* - **Visexa WhatsApp Bot v4.0 Multimodal Edition**
-
-### Quick Start Commands
-- 💬 **Text me**: "Hi, show me what you can do"
-- 🎨 **Generate**: "Create an image of a successful business meeting"
-- 📋 **Commands**: Type "/" for instant command discovery
-- 🎮 **Play**: "/play" for interactive games
-- 💼 **Business**: "/pricing" to see Visexa plans
-- 🎯 **Demo**: "/demo" to schedule consultation
-
-**Experience the future of AI-powered business communication today!** 🚀
+- 💬 **WhatsApp**: Send "SUPPORT" to the bot for comprehensive help
+- 🌐 **Documentation**: [docs.visexa.com/vector-knowledge](https://docs.visexa.com/vector-knowledge)
