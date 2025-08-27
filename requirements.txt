@@ -1,0 +1,41 @@
+# Existing dependencies
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+twilio>=8.0.0
+openai>=1.6.0
+litellm>=1.17.0
+Pillow>=10.0.0
+requests>=2.31.0
+pandas>=2.1.0
+numpy>=1.24.0
+yfinance>=0.2.0
+redis>=5.0.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+python-dateutil>=2.8.0
+pytz>=2023.3
+aiofiles>=23.0.0
+asyncio-throttle>=1.0.0
+cryptography>=41.0.0
+openpyxl>=3.1.0
+httpx>=0.25.0
+
+# NEW: Vector store and PDF processing dependencies
+chromadb>=0.4.15
+pypdf>=3.17.0
+sentence-transformers>=2.2.2
+
+# Optional: Alternative PDF readers (if pypdf doesn't work)
+# PyPDF2>=3.0.1
+# pdfplumber>=0.9.0
+
+# Optional: Alternative vector stores (uncomment as needed)
+# pinecone-client>=2.2.4
+# qdrant-client>=1.6.4
+
+# Optional: Advanced text processing
+# langchain>=0.0.350
+# tiktoken>=0.5.0

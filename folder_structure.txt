@@ -1,0 +1,47 @@
+Vis-Visexa-AI-WhatsApp-Bot/
+├── .git/
+├── app/
+│   ├── __init__.py
+│   ├── business_tools.py
+│   ├── command_handler.py
+│   ├── cookies_utils.py
+│   ├── flight_api.py
+│   ├── flight_command_handler.py
+│   ├── flight_formatter.py
+│   ├── flight_tool.py
+│   ├── image_generation.py
+│   ├── kb_ingestion.py
+│   ├── knowledge_base.py
+│   ├── logger_utils.py
+│   ├── main.py
+│   ├── multimodal_handler.py
+│   ├── openai_utils.py
+│   ├── prompts.py
+│   ├── redis_utils.py
+│   ├── twilio_service.py
+│   ├── vector_store.py
+│   └── vis_agent.py
+├── chroma_data/
+│   ├── 93e1b20c-3849-40f3-a592-964386fbcbe3/
+│   └── chroma.sqlite3
+├── generated_images/
+│   ├── angry_dog_baf2d5d7.png
+│   ├── cute_cat_995cb80b.png
+│   ├── cute_dog_d8ed7bdd.png
+│   ├── dragon_de25c1fc.png
+│   ├── man_getting_bitten_b_2bc78294.png
+│   ├── mona_lisa_461d59e0.png
+│   ├── openai_a_robot_20250822_055900.png
+│   ├── openai_an_image_of_a_pig_20250821_074845.png
+│   └── openai_sunset_20250821_085245.png
+├── knowledge_base/
+│   └── visexa-company-overview.pdf
+├── logs/
+│   └── logtest.log
+├── media/
+├── .gitignore
+├── docker-compose.yml
+├── Dockerfile
+├── folder_structure.txt
+├── README.md
+└── requirements.txt

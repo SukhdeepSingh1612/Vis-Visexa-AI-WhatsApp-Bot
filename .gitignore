@@ -1,0 +1,10 @@
+.env
+chroma_data/
+generated_images/
+*.bin
+*.sqlite3
+__pycache__/
+*.pyc
+*.log
+logs/
+.DS_Store
